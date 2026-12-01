@@ -8,14 +8,18 @@ body {
 }
 #nav-belt {
   display: flex;
-  border: 1px solid black;
-  background-color: rgb(255, 98, 0);
+  background-color: rgba(0, 0, 0, 0);
+  background-image: linear-gradient(92.41deg, #003d32, #04734b);
+  background-color: rgb(19, 76, 114);
   width: auto;
   height: 60px;
   box-sizing: border-box;
   justify-content: space-between;
   font-size: 14px;
 }
+
+/*---- main-nav ---- nav-left*/
+
 #nav-left {
   display: flex;
   box-sizing: border-box;
@@ -37,7 +41,7 @@ body {
   background-size: 330px auto;
   background-position: -192px -186px;
   font-family: "Amazon Ember", Arial, sans-serif;
-  margin-left: 1px;
+  margin-left: 2px;
   margin-right: 1px;
   margin-top: 1px;
   padding-bottom: 0px;
@@ -46,7 +50,6 @@ body {
 }
 #nav-global-location {
   display: flex;
-  flex-direction: row;
   flex-wrap: nowrap;
   width: 193px;
   box-sizing: border-box;
@@ -56,8 +59,6 @@ body {
   color: rgb(214, 214, 214);
   cursor: pointer;
   float: none;
-  font-family: "Amazon Ember", Arial, sans-serif;
-  font-size: 14px;
   height: 50px;
   line-height: 39px;
   margin-bottom: 5px;
@@ -65,32 +66,19 @@ body {
   margin-right: 2px;
   margin-top: 5px;
   min-height: 24px;
-  overflow-x: hidden;
-  overflow-y: hidden;
   padding-bottom: 0px;
   padding-left: 9px;
   padding-right: 9px;
   padding-top: 0px;
-  position: static;
-  scroll-margin-bottom: 0px;
-  scroll-margin-left: 0px;
-  scroll-margin-right: 0px;
-  scroll-margin-top: 0px;
-  text-decoration-color: rgb(214, 214, 214);
-  text-decoration-line: none;
-  text-decoration-style: solid;
-  text-decoration-thickness: auto;
-  text-size-adjust: 100%;
-  -webkit-box-align: center;
 }
 #glow-ingress-block {
   display: flex;
   flex-direction: column;
 }
+
 .nav-line-1 {
   box-sizing: border-box;
-  display: block;
-  float: left;
+  display: flex;
   font-family: "Amazon Ember", Arial, sans-serif;
   cursor: pointer;
   color: white;
@@ -99,9 +87,9 @@ body {
   height: 14px;
   line-height: 14px;
   text-size-adjust: 100%;
-  text-wrap-mode: nowrap;
-  white-space-collapse: collapse;
-  width: 155.141px;
+}
+.nav-line-1 .nav-location {
+  width: 155px;
   margin-top: 0px;
   padding-right: 0px;
 }
@@ -109,20 +97,20 @@ body {
   box-sizing: border-box;
   color: white;
   cursor: pointer;
-  display: block;
-  float: left;
+  display: flex;
   font-family: "Amazon Ember", Arial, sans-serif;
   font-size: 14px;
   font-weight: 700;
   height: 16px;
   line-height: 15px;
+  text-size-adjust: 100%;
+}
+.nav-line-2 .nav-location {
   padding-bottom: 1px;
   padding-right: 0px;
-  text-size-adjust: 100%;
-  text-wrap-mode: nowrap;
-  white-space-collapse: collapse;
-  width: 155.141px;
+  width: 155px;
 }
+
 #nav-packard-glow-loc-icon {
   display: inline-block;
   background-image: url("../images/new-nav-sprite-global-1x_blueheaven-privacy._CB779569577_.png");
@@ -130,28 +118,19 @@ body {
   background-position: -72px -310px;
   background-repeat: no-repeat;
   box-sizing: border-box;
-  color: rgb(214, 214, 214);
   cursor: pointer;
   float: none;
-  font-family: "Amazon Ember", Arial, sans-serif;
-  font-size: 14px;
   height: 18px;
   left: 2px;
   line-height: 39px;
   margin-top: 8px;
-  position: static;
   text-size-adjust: 100%;
   top: 8px;
-  unicode-bidi: isolate;
   width: 15px;
 }
 
-#nav-right {
-  display: flex;
-  border: 1px solid black;
-  box-sizing: border-box;
-  width: 381px;
-}
+/*---- main-nav ---- nav-fill*/
+
 #nav-fill {
   display: flex;
   flex-basis: auto;
@@ -159,11 +138,8 @@ body {
   flex-shrink: 1;
   box-sizing: border-box;
   width: 625px;
-  font-family: "Amazon Ember", Arial, sans-serif;
-  font-size: 14px;
   height: 60px;
   line-height: 12px;
-  position: static;
 }
 #nav-search-bar-form {
   box-sizing: border-box;
@@ -171,8 +147,6 @@ body {
   flex-basis: 0px;
   flex-grow: 1;
   flex-shrink: 1;
-  font-family: "Amazon Ember", Arial, sans-serif;
-  font-size: 14px;
   height: 40px;
   padding-bottom: 0px;
   padding-left: 6px;
@@ -189,26 +163,23 @@ body {
   display: flex;
   box-sizing: border-box;
   align-items: center;
-  background-color: rgb(212, 212, 212);
-  color: rgb(15, 17, 17);
-  font-family: "Amazon Ember", Arial, sans-serif;
-  font-size: 14px;
+  background-color: rgb(230, 230, 230);
   height: 40px;
   line-height: 12px;
   padding-left: 5px;
   position: relative;
-  border-bottom-color: rgb(212, 212, 212);
+  border-bottom-color: rgb(230, 230, 230);
   border-bottom-left-radius: 4px;
   border-bottom-right-radius: 0px;
   border-bottom-style: solid;
   border-bottom-width: 1px;
-  border-left-color: rgb(212, 212, 212);
+  border-left-color: rgb(230, 230, 230);
   border-left-style: solid;
   border-left-width: 1px;
   border-right-color: rgb(205, 205, 205);
   border-right-style: solid;
   border-right-width: 1px;
-  border-top-color: rgb(212, 212, 212);
+  border-top-color: rgb(230, 230, 230);
   border-top-left-radius: 4px;
   border-top-right-radius: 0px;
   border-top-style: solid;
@@ -217,7 +188,7 @@ body {
 
 #nav-search-label-id {
   box-sizing: border-box;
-  color: rgb(0, 0, 0);
+  color: rgb(85, 85, 85);
   cursor: pointer;
   display: block;
   font-family: "Amazon Ember", Arial, sans-serif;
@@ -256,42 +227,62 @@ body {
   border-top-style: solid;
   border-top-width: 4px;
 }
-/* 
-
-.nav-fill-search {
+.nav-search-field {
   box-sizing: border-box;
   color: rgb(15, 17, 17);
   display: flex;
   flex-basis: 0px;
   flex-grow: 1;
   flex-shrink: 1;
-  float: none;
   font-family: "Amazon Ember", Arial, sans-serif;
   font-size: 14px;
   height: 40px;
   line-height: 12px;
-  overflow-x: hidden;
-  overflow-y: hidden;
   position: static;
-  text-size-adjust: 100%;
-  text-wrap-mode: nowrap;
-  top: -5px;
-  unicode-bidi: isolate;
-  white-space-collapse: collapse;
+  top: 5px;
   width: 534px;
-  zoom: 1;
-  border: none;
-}
-.nav-search-field {
-  background-attachment: scroll;
+  align-items: center;
   background-clip: border-box;
   background-color: rgb(255, 255, 255);
-  background-image: none;
   background-origin: padding-box;
   background-position: 0% 0%;
   background-repeat: repeat;
   background-size: auto;
+}
+#twotabsearchtextbox {
+  border: none;
+  outline: none;
+  background-color: rgba(0, 0, 0, 0);
+  box-sizing: border-box;
+  color: rgb(17, 17, 17);
+  cursor: text;
+  direction: ltr;
+  display: flex;
+  font-family: "Amazon Ember", Arial, sans-serif;
+  font-size: 15px;
+  font-stretch: 100%;
+  height: 8px;
+  left: 0px;
+  padding-bottom: 10px;
+  padding-left: 0px;
+  padding-right: 10px;
+  padding-top: 7px;
+  position: static;
+  text-align: start;
+  text-indent: 8px;
+  line-height: 15px;
+  margin: 0px 0px;
+  width: 534px;
+  z-index: 9;
+}
+.nav-right-seach {
+  background-color: rgb(169, 23, 111);
+  background-image: none;
+  background-position: 0px -381px;
+  background-repeat: repeat-x;
   border-bottom-color: rgb(15, 17, 17);
+  border-bottom-left-radius: 0px;
+  border-bottom-right-radius: 4px;
   border-bottom-style: none;
   border-bottom-width: 0px;
   border-image-outset: 0;
@@ -305,25 +296,376 @@ body {
   border-right-color: rgb(15, 17, 17);
   border-right-style: none;
   border-right-width: 0px;
-  border-top-color: rgba(0, 0, 0, 0);
-  border-top-style: solid;
-  border-top-width: 1px;
+  border-top-color: rgb(15, 17, 17);
+  border-top-left-radius: 0px;
+  border-top-right-radius: 4px;
+  border-top-style: none;
+  border-top-width: 0px;
   box-sizing: border-box;
   color: rgb(15, 17, 17);
+  cursor: pointer;
   display: flex;
-  flex-basis: 0px;
-  flex-grow: 1;
-  flex-shrink: 1;
   float: none;
   font-family: "Amazon Ember", Arial, sans-serif;
   font-size: 14px;
   height: 40px;
   line-height: 12px;
   position: static;
+  right: 0px;
   text-size-adjust: 100%;
-  text-wrap-mode: nowrap;
   top: 5px;
-  unicode-bidi: isolate;
-  white-space-collapse: collapse;
-  width: 534px;
-} */
+  width: 45px;
+}
+#nav-search-submit-text {
+  background-image: url("../images/new-nav-sprite-global-1x_blueheaven-privacy._CB779569577_.png");
+  background-size: 301px auto;
+  background-position: -70px -253px;
+  background-repeat: no-repeat;
+  box-sizing: border-box;
+  color: rgb(17, 17, 17);
+  cursor: pointer;
+  display: flex;
+  flex-basis: auto;
+  flex-grow: 1;
+  flex-shrink: 1;
+  font-family: "Amazon Ember", Arial, sans-serif;
+  font-size: 14px;
+  height: 42px;
+  left: 12px;
+  line-height: 12px;
+  position: static;
+  text-indent: -500px;
+  text-shadow: none;
+  text-size-adjust: 100%;
+  top: 10px;
+  width: 45;
+}
+
+#nav-search-submit-button {
+  background-clip: border-box;
+  background-color: rgba(0, 0, 0, 0);
+  background-image: none;
+  background-origin: padding-box;
+  background-position: 0px 0px;
+  background-repeat: repeat;
+  background-size: auto;
+  border-bottom-color: rgb(255, 255, 255);
+  border-bottom-style: none;
+  border-bottom-width: 0px;
+  border-image-outset: 0;
+  border-image-repeat: stretch;
+  border-image-slice: 100%;
+  border-image-source: none;
+  border-image-width: 1;
+  border-left-color: rgb(255, 255, 255);
+  border-left-style: none;
+  border-left-width: 0px;
+  border-right-color: rgb(255, 255, 255);
+  border-right-style: none;
+  border-right-width: 0px;
+  border-top-color: rgb(255, 255, 255);
+  border-top-style: none;
+  border-top-width: 0px;
+  box-sizing: border-box;
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+  display: flex;
+  float: none;
+  height: 42px;
+  letter-spacing: normal;
+  line-height: 1px;
+  margin: 0px;
+  outline-color: rgb(255, 255, 255);
+  outline-style: none;
+  outline-width: 0px;
+  overflow-clip-margin: 0px;
+  overflow-x: clip;
+  overflow-y: clip;
+  padding-block-end: 0px;
+  padding-block-start: 0px;
+  padding-inline-end: 0px;
+  padding-inline-start: 0px;
+  padding: 0px;
+  position: static;
+  text-align: center;
+  text-indent: -1000px;
+  text-rendering: auto;
+  text-shadow: none;
+  text-size-adjust: 100%;
+  text-transform: none;
+  text-wrap-mode: nowrap;
+  transition-behavior: normal;
+  transition-delay: 0s;
+  transition-duration: 0.1s;
+  transition-property: all;
+  transition-timing-function: linear;
+  user-select: none;
+  vertical-align: middle;
+  white-space-collapse: preserve;
+  width: 45px;
+  word-spacing: 0px;
+}
+/*---- main-nav ---- nav-right*/
+
+#nav-right {
+  box-sizing: border-box;
+  color: rgb(15, 17, 17);
+  display: flex;
+  float: none;
+  font-family: "Amazon Ember", Arial, sans-serif;
+  font-size: 14px;
+  height: 60px;
+  line-height: 12px;
+  min-width: auto;
+  position: static;
+  text-size-adjust: 100%;
+  width: 381px;
+  justify-content: space-around;
+}
+#nav-tools {
+  display: flex;
+  box-sizing: border-box;
+  color: rgb(15, 17, 17);
+  float: none;
+  font-family: "Amazon Ember", Arial, sans-serif;
+  font-size: 14px;
+  height: 58px;
+  line-height: 12px;
+  margin-top: 2px;
+  padding-bottom: 0px;
+  padding-left: 0px;
+  padding-right: 0px;
+  padding-top: 3px;
+  position: static;
+  text-decoration-color: rgb(15, 17, 17);
+  text-decoration-line: none;
+  text-decoration-style: solid;
+  text-decoration-thickness: auto;
+  text-size-adjust: 100%;
+  gap: 5px;
+}
+
+#icp-nav-flyout {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  width: 60px;
+  height: 55px;
+  margin-bottom: 0px;
+  margin-left: 1px;
+  margin-right: 1px;
+  margin-top: 0px;
+}
+
+.nav-line {
+  box-sizing: border-box;
+  color: rgb(255, 255, 255);
+  display: flex;
+  height: 55px;
+  width: 55px;
+  cursor: pointer;
+  font-family: "Amazon Ember", Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 15px;
+  align-items: center;
+}
+.icp-nav-flag {
+  background-image: url(../images/lS7Dfi6bKlLiBST.png);
+  background-position: 0px -130px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  margin-bottom: 1px;
+  margin-left: 0px;
+  margin-right: 2px;
+  margin-top: 0px;
+  padding: 0px;
+  width: 24px;
+  height: 18px;
+}
+.nav-arrow {
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 4px solid white;
+  background-color: rgba(0, 0, 0, 0);
+}
+.lang-arrow {
+  border-bottom: 0;
+  margin-top: 4px;
+  margin-left: -7px;
+  padding-left: 0;
+}
+
+#nav-link-accountList {
+  display: flex;
+  align-items: center;
+  bottom: 0px;
+  box-sizing: border-box;
+  color: rgb(15, 17, 17);
+  float: none;
+  height: 55px;
+  left: 0px;
+  line-height: 12px;
+  text-decoration-color: rgb(15, 17, 17);
+  text-decoration-line: none;
+  text-decoration-style: solid;
+  text-decoration-thickness: auto;
+  text-size-adjust: 100%;
+  width: 140px;
+}
+#nav-a-accountList {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  color: rgb(214, 214, 214);
+  cursor: pointer;
+  flex-shrink: 0;
+  flex-wrap: nowrap;
+  float: none;
+  height: 50px;
+  align-items: center;
+  line-height: 44px;
+  margin: 0px;
+  padding-top: 7px;
+  text-size-adjust: 100%;
+  top: 1px;
+  width: 125px;
+  text-decoration-color: rgb(15, 17, 17);
+  text-decoration-line: none;
+  text-decoration-style: solid;
+  text-decoration-thickness: auto;
+}
+
+.nav-a {
+  width: 120px;
+  margin: 0px;
+  padding: 0px;
+}
+.a-arrow {
+  border-bottom: 0;
+  margin-top: 7px;
+  margin-left: 2px;
+}
+#nav-orders {
+  box-sizing: border-box;
+  color: rgb(214, 214, 214);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  flex-wrap: nowrap;
+  float: none;
+  height: 50px;
+  justify-content: center;
+  align-items: left;
+  line-height: 44px;
+  text-decoration-color: rgb(214, 214, 214);
+  text-decoration-line: none;
+  text-decoration-style: solid;
+  text-decoration-thickness: auto;
+  text-size-adjust: 100%;
+  width: 70px;
+}
+
+#nav-cart {
+  box-sizing: border-box;
+  color: rgb(214, 214, 214);
+  cursor: pointer;
+  display: flex;
+  flex-shrink: 0;
+  flex-wrap: nowrap;
+  float: none;
+  font-family: "Amazon Ember", Arial, sans-serif;
+  font-size: 14px;
+  height: 50px;
+  justify-content: center;
+  line-height: 44px;
+  margin-bottom: 0px;
+  margin-left: auto;
+  margin-right: 11px;
+  margin-top: 0px;
+  padding-bottom: 11px;
+  padding-left: 9px;
+  padding-right: 9px;
+  padding-top: 0px;
+  text-decoration-color: rgb(214, 214, 214);
+  text-decoration-line: none;
+  text-decoration-style: solid;
+  text-decoration-thickness: auto;
+  text-size-adjust: 100%;
+  top: 1px;
+  width: 84px;
+}
+
+#nav-cart-count-container {
+  align-items: flow-start;
+  box-sizing: border-box;
+  color: rgb(214, 214, 214);
+  cursor: pointer;
+  float: none;
+  justify-content: flow-end;
+  margin: 0px;
+  padding: 0px;
+  text-size-adjust: 100%;
+  position: relative;
+  display: inline-block;
+  width: 38px;
+  height: 26px;
+}
+#nav-cart-count {
+  float: none;
+  box-sizing: border-box;
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+  font-family: "Amazon Ember", Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  height: 16px;
+  line-height: 16px;
+  margin: 0px;
+  padding: 0px;
+  text-size-adjust: 100%;
+  position: absolute;
+  top: 5px;
+  left: 18px;
+}
+.nav-cart-icon {
+  background-image: url(../images/nav-sprite-global-1x-reorg-privacy._CB779528203_.png);
+  background-repeat: no-repeat;
+  background-size: 350px auto;
+  background-position: -218px -337px;
+  box-sizing: border-box;
+  color: rgb(214, 214, 214);
+  cursor: pointer;
+  display: flex;
+  float: none;
+  height: 40px;
+  text-size-adjust: 100%;
+  width: 40px;
+  position: relative;
+  top: 8px;
+}
+
+#nav-cart-text-container {
+  align-items: flow-start;
+  box-sizing: border-box;
+  color: rgb(214, 214, 214);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  float: none;
+  font-family: "Amazon Ember", Arial, sans-serif;
+  font-size: 14px;
+  height: 39px;
+  justify-content: flow-end;
+  line-height: 44px;
+  margin-left: 2px;
+  padding: 0px;
+  text-size-adjust: 100%;
+  width: 28px;
+}
