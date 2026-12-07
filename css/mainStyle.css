@@ -26,17 +26,16 @@
 }
 #appleFamilyStripe_feature {
   box-sizing: border-box;
-  background-color: #fafafa;
   display: block;
   height: 159px;
-  text-size-adjust: 100%;
   width: 1323px;
 }
 .apple-brand-showcase_family {
+  background-color: #fafafa;
   box-shadow: rgba(0, 0, 0, 0.05) 0px 14px 20px -14px inset;
   box-sizing: border-box;
   display: flex;
-  height: 159px;
+  height: 139px;
   justify-content: center;
 }
 .qa-title {
@@ -64,7 +63,6 @@
   overflow-clip-margin: content-box;
   overflow-x: clip;
   overflow-y: clip;
-  text-size-adjust: 100%;
   vertical-align: top;
   width: 173px;
 }
@@ -95,7 +93,6 @@
   min-width: 85px;
   position: relative;
   text-align: center;
-  text-size-adjust: 100%;
   width: 158px;
 }
 .apple-item {
@@ -109,7 +106,6 @@
   overflow-y: hidden;
   text-align: center;
   text-overflow: ellipsis;
-  text-size-adjust: 100%;
   text-wrap-mode: nowrap;
   white-space-collapse: collapse;
   width: 158.188px;
@@ -152,7 +148,6 @@
   overflow-x: clip;
   overflow-y: clip;
   text-align: center;
-  text-size-adjust: 100%;
   text-wrap-mode: nowrap;
   white-space-collapse: collapse;
   width: 85px;
@@ -166,7 +161,242 @@
   font-size: 12px;
   line-height: 16px !important;
   text-align: center;
-  text-size-adjust: 100%;
   text-wrap-mode: nowrap;
   white-space-collapse: collapse;
+}
+
+#rightCol {
+}
+#leftCol {
+  box-sizing: border-box;
+  display: block;
+  float: left;
+  height: 493px;
+  width: 422px;
+}
+
+#imageBlock {
+  box-sizing: border-box;
+  display: block;
+  height: 471px;
+  width: 422px;
+  opacity: 1;
+  pointer-events: auto;
+  position: relative;
+}
+.a-fixed-left-grid {
+  box-sizing: border-box;
+  display: block;
+  height: 471px;
+  width: 422px;
+  padding: 0px 0px 0px 40px;
+  pointer-events: auto;
+  position: relative;
+}
+
+#altImsges {
+  box-sizing: border-box;
+  display: block;
+  float: left;
+  height: 466px;
+  width: 40px;
+  margin-left: -40px;
+  min-height: 1px;
+  overflow-x: visible;
+  overflow-y: visible;
+  position: relative;
+}
+.a-unsorted-list {
+  box-sizing: border-box;
+  display: block;
+  height: 434px;
+  list-style-type: disc;
+  margin: 32px 0 0 0;
+  padding: 0;
+}
+.a-spacing-small {
+  box-sizing: border-box;
+  display: list-item;
+  height: 52px;
+  list-style-image: none;
+  list-style-position: outside;
+  list-style-type: none;
+  margin: 0px 0px 8px 0px;
+  overflow-wrap: break-word;
+}
+.a-img {
+  background-color: rgba(0, 0, 0, 0);
+  position: relative;
+  width: 40px;
+  height: 52px;
+  border: 1px solid rgb(136, 140, 140);
+  border-radius: 12px;
+  overflow: hidden;
+  box-sizing: border-box;
+  cursor: pointer;
+  display: inline-block;
+  list-style-image: none;
+  list-style-position: outside;
+  list-style-type: none;
+  overflow-wrap: break-word;
+  overflow: hidden;
+  padding: 0px;
+  pointer-events: auto;
+  text-align: center;
+  text-decoration-color: rgb(15, 17, 17);
+  text-decoration-line: none;
+  text-decoration-style: solid;
+  text-decoration-thickness: auto;
+  vertical-align: middle;
+}
+.a-img:hover {
+  border: 1px solid rgb(33, 98, 161);
+}
+.a-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+#more-img::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(15, 17, 17, 0.65);
+  z-index: 1;
+}
+
+.textMoreImages {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-family: sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+}
+.a-size-mini {
+  box-sizing: border-box;
+  color: rgb(86, 89, 89);
+  display: block;
+  font-family: Arial, sans-serif;
+  font-size: 9px;
+  font-weight: 700;
+  height: 18px;
+  width: 40px;
+  line-height: 16px;
+  list-style-image: none;
+  list-style-position: outside;
+  list-style-type: none;
+  overflow-wrap: break-word;
+  padding-top: 2px;
+  text-align: center;
+  text-wrap-mode: nowrap;
+  white-space-collapse: collapse;
+}
+.a-main-image-col {
+  box-sizing: border-box;
+  color: rgb(15, 17, 17);
+  display: block;
+  float: left;
+  height: 471px;
+  width: 382px;
+  min-height: 1px;
+  overflow-x: visible;
+  overflow-y: visible;
+  padding-left: 13px;
+  position: relative;
+}
+/* .a-row .a-grid-vertical-align {
+  border-collapse: collapse;
+  box-sizing: border-box;
+  color: rgb(15, 17, 17);
+  display: table;
+  height: 307px;
+  width: 258px;
+  margin-bottom: 12px;
+  opacity: 1;
+  pointer-events: auto;
+  table-layout: fixed;
+} */
+#main-image-container {
+  border-collapse: collapse;
+  box-sizing: border-box;
+  color: rgb(15, 17, 17);
+  display: block;
+  height: 307px;
+  line-height: 20px;
+  max-height: 700px;
+  pointer-events: auto;
+  position: relative;
+  width: 258px;
+}
+/* #landingImage {
+  border-bottom-color: rgb(15, 17, 17);
+  border-bottom-style: none;
+  border-bottom-width: 0px;
+  border-collapse: collapse;
+  border-image-outset: 0;
+  border-image-repeat: stretch;
+  border-image-slice: 100%;
+  border-image-source: none;
+  border-image-width: 1;
+  border-left-color: rgb(15, 17, 17);
+  border-left-style: none;
+  border-left-width: 0px;
+  border-right-color: rgb(15, 17, 17);
+  border-right-style: none;
+  border-right-width: 0px;
+  border-top-color: rgb(15, 17, 17);
+  border-top-style: none;
+  border-top-width: 0px;
+  box-sizing: border-box;
+  cursor: pointer;
+  display: inline;
+  height: 439px;
+  list-style-image: none;
+  list-style-position: outside;
+  list-style-type: none;
+  max-height: 439px;
+  max-width: 369px;
+  overflow-clip-margin: content-box;
+  overflow-wrap: break-word;
+  overflow-x: clip;
+  overflow-y: clip;
+  pointer-events: auto;
+  text-align: center;
+  vertical-align: top;
+  visibility: visible;
+  width: 365px;
+} */
+#canvasCaption {
+  box-sizing: border-box;
+  color: rgb(86, 89, 89);
+  display: block;
+  height: 20px;
+  min-height: 20px;
+  pointer-events: auto;
+  text-align: center;
+  width: 368px;
+}
+#a-fullView {
+  box-sizing: border-box;
+  color: rgb(33, 98, 161);
+  cursor: pointer;
+  display: inline;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  height: auto;
+  line-height: 20px;
+  pointer-events: auto;
+  text-align: center;
+  text-decoration-color: rgb(33, 98, 161);
+  text-decoration-line: none;
+  text-decoration-style: solid;
+  text-decoration-thickness: auto;
+  width: auto;
 }
