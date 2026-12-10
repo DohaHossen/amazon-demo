@@ -8,6 +8,17 @@ body {
   overflow-y: scroll;
   overflow-x: hidden;
 }
+::-webkit-scrollbar {
+  width: 7px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgb(127, 127, 127);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #565959;
+}
 #nav-belt {
   display: flex;
   background-color: rgba(0, 0, 0, 0);
