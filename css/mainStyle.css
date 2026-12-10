@@ -21,7 +21,7 @@
   box-sizing: border-box;
   display: block;
   height: auto;
-  min-height: 16544px;
+  min-height: 2050px;
   min-width: 996px;
   margin: 20px 0px 0px 0px;
   padding: 0px 18px 18px 18px;
@@ -526,11 +526,11 @@
   height: 1px;
   margin: 0 0 12px 0;
   overflow: hidden;
-  width: 237px;
+  width: auto;
 }
 #wishListMainButton {
   background-color: rgb(255, 255, 255);
-  border: 1px solid rgb(15, 17, 17);
+  border: 1px solid rgb(136, 140, 140);
   border-radius: 8px;
   box-sizing: border-box;
   cursor: pointer;
@@ -575,7 +575,6 @@
   margin-left: 441px;
   margin-right: 300px;
   width: 581px;
-  border: 1px solid;
 }
 #title {
   box-sizing: border-box;
@@ -742,7 +741,6 @@
   flex-wrap: nowrap;
   align-items: center;
   height: 20px;
-  width: 581px;
   margin: 5px 0 10px 0;
   justify-content: flex-start;
 }
@@ -769,7 +767,526 @@
   text-wrap-mode: nowrap;
   white-space-collapse: collapse;
 }
-/**********about me section************/
+#availability {
+  box-sizing: border-box;
+  color: rgb(15, 17, 17);
+  display: block;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  height: 52px;
+  line-height: 20px;
+  margin-bottom: 12px;
+  margin-top: 0px;
+  padding-block-start: 4px;
+  width: 581px;
+}
+.primary-availability-message {
+  box-sizing: border-box;
+  color: rgb(15, 17, 17);
+  display: inline;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  height: auto;
+  line-height: 24px;
+  text-rendering: optimizeLegibility;
+  text-size-adjust: 100%;
+  width: auto;
+}
+.a-size-base {
+  box-sizing: border-box;
+  color: rgb(15, 17, 17);
+  cursor: pointer;
+  display: inline;
+  font-family: Arial, sans-serif;
+  height: auto;
+  width: auto;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 700;
+}
+.inline-twister-dim-title {
+  color: rgb(15, 17, 17);
+  display: block;
+  height: 31px;
+  margin: 0;
+  padding: 0;
+  width: 579px;
+}
+#color_name_2-announce {
+  background-color: rgba(0, 0, 0, 0);
+  border: 0px none rgb(15, 17, 17);
+  box-sizing: border-box;
+  color: rgb(15, 17, 17);
+  cursor: pointer;
+  display: block;
+  height: 317px;
+  list-style: none outside none;
+  margin: 0;
+  outline: 0px none rgb(15, 17, 17);
+  overflow-wrap: break-word;
+  padding: 0;
+  text-align: start;
+  white-space: normal;
+  width: 73px;
+}
+.image-swatch-button-with-slots {
+  background-color: rgb(33, 98, 161);
+  border: 1px solid rgb(33, 98, 161);
+  border-radius: 8px;
+  box-sizing: border-box;
+  cursor: pointer;
+  display: inline-block;
+  height: 319px;
+  list-style: none outside none;
+  margin: 0;
+  overflow: hidden;
+  overflow-wrap: break-word;
+  padding: 0;
+  width: 75px;
+}
+.a-button-inner {
+  background-clip: border-box, border-box;
+  background-color: rgba(0, 0, 0, 0);
+  background-image:
+    linear-gradient(0deg, rgb(255, 255, 255), rgb(255, 255, 255)),
+    linear-gradient(0deg, rgb(136, 140, 140), rgb(136, 140, 140));
+  background-origin: padding-box, padding-box;
+  background-position:
+    0% 0%,
+    0% 0%;
+  background-repeat: repeat, repeat;
+  background-size: auto, auto;
+  border-radius: 7px;
+  box-shadow: rgb(33, 98, 161) 0px 0px 0px 2px inset;
+  box-sizing: border-box;
+  color: rgb(15, 17, 17);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  height: 317px;
+  line-height: 20px;
+  list-style: none outside none;
+  overflow: hidden;
+  overflow-wrap: break-word;
+  position: relative;
+  text-align: center;
+  width: 73px;
+}
+
+.swatch-image {
+  border: 0px none rgb(15, 17, 17);
+  box-sizing: border-box;
+  cursor: pointer;
+  display: inline;
+  height: 72px;
+  list-style: none outside none;
+  max-width: 100%;
+  min-width: 5px;
+  overflow: clip;
+  overflow-clip-margin: content-box;
+  overflow-wrap: break-word;
+  padding: 4px;
+  text-align: start;
+  vertical-align: top;
+  white-space: normal;
+  width: 72px;
+}
+.img-divider-normal {
+  background-color: rgba(0, 0, 0, 0);
+  border: 0px inset rgb(213, 217, 217);
+  border-top: 1px solid rgb(213, 217, 217);
+  box-sizing: border-box;
+  color: rgb(128, 128, 128);
+  cursor: pointer;
+  display: block;
+  height: 1px;
+  list-style: none outside none;
+  margin: 0 2px;
+  overflow: hidden;
+  overflow-wrap: break-word;
+  text-align: start;
+  unicode-bidi: isolate;
+  white-space: normal;
+  width: 69px;
+}
+.swatch-text {
+  box-sizing: border-box;
+  color: rgb(15, 17, 17);
+  cursor: pointer;
+  display: block;
+  height: 244px;
+  /* margin: 0; */
+  margin-bottom: 0;
+  overflow-wrap: break-word;
+  text-align: start;
+  white-space: normal;
+  width: 73px;
+  padding-bottom: 4px;
+  padding-left: 4px;
+  padding-right: 4px;
+  padding-top: 0px;
+}
+
+#twisterAvailability {
+  box-sizing: border-box;
+  color: rgb(15, 17, 17);
+  cursor: pointer;
+  display: inline;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  height: auto;
+  line-height: 16px;
+  list-style: none outside none;
+  overflow-wrap: break-word;
+  text-align: start;
+  white-space: normal;
+  width: auto;
+}
+.dimension-values-list {
+  box-sizing: border-box;
+  color: rgb(15, 17, 17);
+  display: flex;
+  flex-wrap: wrap;
+  height: 61px;
+  list-style-type: disc;
+  margin: 0;
+  padding: 0;
+  text-align: start;
+  width: 581px;
+}
+.inline-twister-swatch {
+  box-sizing: border-box;
+  color: rgb(15, 17, 17);
+  display: block;
+  height: 57px;
+  list-style: none outside none;
+  margin: 0 4px 4px;
+  overflow-wrap: break-word;
+  padding-top: 3px;
+  width: auto;
+}
+.size_names-button {
+  background-color: rgb(255, 255, 255);
+  border: 1px solid rgb(136, 140, 140);
+  border-radius: 8px;
+  box-sizing: border-box;
+  color: rgb(15, 17, 17);
+  cursor: pointer;
+  display: inline-block;
+  height: 54px;
+  list-style: none outside none;
+  margin: 0;
+  max-width: 175px;
+  min-width: 50px;
+  overflow: hidden;
+  overflow-wrap: break-word;
+  padding: 0;
+  text-align: center;
+  text-decoration: none;
+  vertical-align: middle;
+  width: 175px;
+}
+.swatch-title-text-display {
+  box-sizing: border-box;
+  color: rgb(15, 17, 17);
+  cursor: pointer;
+  display: block;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  height: 40px;
+  line-height: 20px;
+  list-style: none outside none;
+  overflow: hidden;
+  overflow-wrap: break-word;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: normal;
+  width: 161px;
+  padding: 5px;
+  -webkit-box-orient: vertical;
+}
+.size-name-1 {
+  background-color: rgb(237, 248, 255);
+  border: 3px solid rgb(33, 98, 161);
+  border-radius: 8px;
+}
+#configuration_1:hover,
+#style_name_0:hover,
+.size-name-1:hover {
+  background-color: white;
+  border: 2px solid rgb(33, 98, 161);
+}
+#configuration_0:hover,
+#style_name_1:hover,
+.size-name-0:hover {
+  border: 1px solid rgb(33, 98, 161);
+}
+#style_name_0 {
+  background-color: rgb(237, 248, 255);
+  border: 3px solid rgb(33, 98, 161);
+  border-radius: 8px;
+  box-sizing: border-box;
+  color: rgb(15, 17, 17);
+  cursor: pointer;
+  display: inline-block;
+  height: 34px;
+  list-style: none outside none;
+  margin: 0;
+  max-width: 175px;
+  min-width: 50px;
+  overflow: hidden;
+  overflow-wrap: break-word;
+  padding: 0;
+  text-align: center;
+  text-decoration: none;
+  vertical-align: middle;
+  width: 50px;
+}
+#style_name_1 {
+  background-color: rgb(255, 255, 255);
+  border: 1px solid rgb(136, 140, 140);
+  border-radius: 8px;
+  box-sizing: border-box;
+  cursor: pointer;
+  display: inline-block;
+  height: 34px;
+  list-style: none outside none;
+  margin: 0;
+  max-width: 175px;
+  min-width: 50px;
+  padding-top: 2px;
+  padding-left: 2px;
+  overflow: hidden;
+  overflow-wrap: break-word;
+  text-align: center;
+  text-decoration: none;
+  vertical-align: middle;
+  width: 104px;
+}
+.swatch-title-text-single-line {
+  align-items: center;
+  box-sizing: border-box;
+  color: rgb(15, 17, 17);
+  cursor: pointer;
+  display: flex;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  height: 20px;
+  line-height: 20px;
+  padding-top: 8px;
+  padding-left: 4px;
+  list-style: none outside none;
+  overflow: hidden;
+  overflow-wrap: break-word;
+  text-overflow: ellipsis;
+  white-space: normal;
+  width: auto;
+}
+#configuration_0 {
+  background-color: rgba(0, 0, 0, 0);
+  border: 1px solid rgb(136, 140, 140);
+  border-radius: 8px;
+  box-sizing: border-box;
+  cursor: pointer;
+  display: block;
+  height: 52px;
+  width: 173px;
+  list-style: none outside none;
+  margin: 0;
+  overflow: hidden;
+  overflow-wrap: break-word;
+  padding-left: 4px;
+  text-align: center;
+  text-decoration: none;
+}
+
+#configuration_1 {
+  background-color: rgb(237, 248, 255);
+  border: 3px solid rgb(33, 98, 161);
+  border-radius: 8px;
+  box-sizing: border-box;
+  cursor: pointer;
+  display: inline-block;
+  height: 54px;
+  list-style: none outside none;
+  margin: 0;
+  max-width: 175px;
+  min-width: 50px;
+  overflow: hidden;
+  overflow-wrap: break-word;
+  padding: 0;
+  text-align: center;
+  text-decoration: none;
+  vertical-align: middle;
+  width: 142px;
+}
+#config-1 {
+  padding-top: 23px;
+}
+#poExpander {
+  box-sizing: border-box;
+  display: block;
+  height: 260px;
+  margin-bottom: 0px;
+  max-height: none;
+  overflow: hidden;
+  position: relative;
+  width: 581px;
+}
+.a-spacing-top-small {
+  box-sizing: border-box;
+  display: block;
+  height: 394px;
+  height: auto;
+  padding-bottom: 24px;
+  max-height: none;
+  overflow: hidden;
+  position: relative;
+  width: 581px;
+}
+.a-spacing-micro {
+  border-collapse: collapse;
+  border-spacing: 0px;
+  box-sizing: border-box;
+  color: rgb(15, 17, 17);
+  line-height: 20px;
+  display: table;
+  height: 354px;
+  width: 581px;
+  margin-bottom: 0;
+  text-indent: 0;
+}
+.a-spacing-small-row {
+  border-collapse: collapse;
+  border-color: rgb(15, 17, 17);
+  border-spacing: 2px;
+  box-sizing: border-box;
+  display: table-row;
+  line-height: 20px;
+  height: 23px;
+  margin-bottom: 8px;
+  text-indent: 0;
+  vertical-align: middle;
+  width: 581px;
+  padding: 0px;
+}
+.a-span3 {
+  border-collapse: collapse;
+  border-spacing: 2px;
+  box-sizing: border-box;
+  display: table-cell;
+  float: none;
+  line-height: 20px;
+  height: 46px;
+  width: 139px;
+  margin-right: 0;
+  padding: 3px 3px 3px 0;
+  text-indent: 0;
+  vertical-align: top;
+}
+.a-span9 {
+  border-collapse: collapse;
+  border-spacing: 2px;
+  box-sizing: border-box;
+  display: table-cell;
+  float: none;
+  height: 46px;
+  width: 441px;
+  margin-right: 0;
+  padding: 3px 0 3px 3px;
+  text-indent: 0;
+  vertical-align: top;
+}
+.po-break-word {
+  border-collapse: collapse;
+  border-spacing: 2px;
+  box-sizing: border-box;
+  color: rgb(15, 17, 17);
+  display: inline;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  height: auto;
+  line-height: 20px;
+  text-indent: 0;
+  width: auto;
+  word-break: break-word;
+}
+#poToggleButton {
+  background-color: rgb(255, 255, 255);
+  bottom: 0;
+  box-sizing: border-box;
+  display: block;
+  height: 24px;
+  line-height: 20px;
+  opacity: 1;
+  outline: 0px none rgb(15, 17, 17);
+  position: absolute;
+  width: 581px;
+  z-index: 1;
+}
+#a-expander-content-fade {
+  background: linear-gradient(rgba(141, 65, 65, 0), rgb(255, 255, 255)) 0% 0% /
+    auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);
+  box-sizing: border-box;
+  display: block;
+  height: 16px;
+  left: 0px;
+  position: absolute;
+  top: -16px;
+  width: 581px;
+}
+#poToggleButton-declarative {
+  align-items: center;
+  box-sizing: border-box;
+  color: rgb(33, 98, 161);
+  cursor: pointer;
+  display: inline-flex;
+  height: 24px;
+  min-height: 24px;
+  text-decoration: none;
+  white-space: nowrap;
+  width: auto;
+}
+.a-icon-extender-expand {
+  background-image: none;
+  background-position: -82px -293px;
+  background-repeat: no-repeat;
+  background-size: 400px 900px;
+  border: 0px solid rgb(15, 17, 17);
+  border-bottom-width: 2px;
+  border-right-width: 2px;
+  box-sizing: border-box;
+  color: rgb(33, 98, 161);
+  cursor: pointer;
+  display: inline-block;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-style: italic;
+  height: 8px;
+  width: 8px;
+  line-height: 20px;
+  margin: -2px 5.39px 3px 2px;
+  opacity: 1;
+  padding: 3px;
+  position: relative;
+  transform: matrix(0.707107, 0.707107, -0.707107, 0.707107, 0, 0);
+  vertical-align: baseline;
+}
+.a-expander-prompt {
+  box-sizing: border-box;
+  color: rgb(33, 98, 161);
+  cursor: pointer;
+  display: inline;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  height: auto;
+  width: auto;
+  overflow-wrap: break-word;
+}
+
+/**********about item section************/
 #feature-bullets {
   box-sizing: border-box;
   color: rgb(15, 17, 17);
@@ -827,7 +1344,65 @@
 .a-spacing-mini.more-space {
   min-height: 80px;
 }
-
+.tell_amazon {
+  box-sizing: border-box;
+  display: block;
+  height: 20px;
+  width: 581px;
+  line-height: 10px;
+  margin-top: 30px;
+}
+.amazon_icon_core_report {
+  border: 0px none rgb(15, 17, 17);
+  box-sizing: border-box;
+  color: rgb(15, 17, 17);
+  cursor: pointer;
+  display: inline-block;
+  filter: none;
+  font-family: "Amazon Ember", Arial, sans-serif;
+  font-size: 14px;
+  height: 20px;
+  line-height: 20px;
+  margin-right: 4px;
+  max-width: 100%;
+  overflow: clip;
+  overflow-clip-margin: content-box;
+  text-size-adjust: 100%;
+  vertical-align: top;
+  width: 20px;
+}
+.tell_amazon_link {
+  box-sizing: border-box;
+  color: rgb(33, 98, 161);
+  cursor: pointer;
+  display: inline;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  height: auto;
+  width: auto;
+  line-height: 20px;
+  text-decoration-color: rgb(33, 98, 161);
+  text-decoration-line: none;
+  text-decoration-style: solid;
+  text-decoration-thickness: auto;
+}
+.care-img {
+  border: 0px none rgb(15, 17, 17);
+  border-radius: 0px;
+  box-sizing: border-box;
+  color: rgb(15, 17, 17);
+  display: inline;
+  height: 118px;
+  width: 479px;
+  line-height: 21px;
+  max-width: 100%;
+  overflow: clip;
+  overflow-clip-margin: content-box;
+  overflow-wrap: break-word;
+  text-align: left;
+  vertical-align: top;
+  margin-top: 20px;
+}
 /*****************footer*********************/
 #navFooter {
   background-color: rgb(22, 29, 38);
