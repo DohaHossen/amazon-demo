@@ -354,6 +354,10 @@
   pointer-events: auto;
   position: relative;
 }
+#main-watch {
+  max-width: 369px;
+  max-height: 439px;
+}
 
 #canvasCaption {
   box-sizing: border-box;
@@ -1507,7 +1511,7 @@
   font-size: 14px;
   line-height: 20px;
   margin: 0;
-  min-width: 320px;
+  min-width: 1360px;
   padding: 0;
   position: relative;
   text-align: center;
