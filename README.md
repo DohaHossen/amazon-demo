@@ -13,3 +13,13 @@ https://www.amazon.com/Apple-Watch-Smartwatch-Starlight-Aluminum/dp/B0HJ9SMYXY?p
 
 - **HTML** – Semantic page structure
 - **CSS** – Flexbox layouts, responsive media queries, and full-width image scaling
+- 
+## amazon product
+<img width="1366" height="646" alt="amazon-product1" src="https://github.com/user-attachments/assets/026beb13-d971-4cc4-8ebc-23fcd8babdc3" />
+<img width="1366" height="653" alt="amazon-product2" src="https://github.com/user-attachments/assets/209c7d89-5919-4910-9b64-e7b3dc3ca31d" />
+<img width="1366" height="640" alt="amazon-product3" src="https://github.com/user-attachments/assets/d5a7eb8b-c4a6-42e3-9431-33908a194ece" />
+<img width="1366" height="637" alt="amazon-product4" src="https://github.com/user-attachments/assets/65d9c1e2-df31-4590-a6a7-57f4d52725aa" />
+<img width="1366" height="648" alt="amazon-product5" src="https://github.com/user-attachments/assets/35975703-512d-4893-9912-ee0f3b17783f" />
+
+
+
