@@ -19,6 +19,27 @@ body {
 ::-webkit-scrollbar-thumb:hover {
   background: #565959;
 }
+#navbar {
+  box-sizing: border-box;
+  display: flex;
+  flex-basis: auto;
+  flex-direction: column;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-wrap: nowrap;
+  float: none;
+  height: 99px;
+  left: 0px;
+  margin-bottom: 0px;
+  margin-left: 0px;
+  margin-right: 0px;
+  margin-top: 0px;
+  min-width: 1360px;
+  position: static;
+  top: 0px;
+  width: auto;
+  z-index: 198;
+}
 #nav-belt {
   display: flex;
   background-color: rgba(0, 0, 0, 0);
@@ -355,6 +376,7 @@ body {
   color: rgb(15, 17, 17);
   float: none;
   height: 58px;
+  width: auto;
   margin-top: 5px;
   margin-left: 5px;
   padding: 3px 0 0;
@@ -369,6 +391,8 @@ body {
 #icp-nav-flyout {
   box-sizing: border-box;
   display: flex;
+  /* float: none; */
+  /* flex-wrap: nowrap; */
   align-items: center;
   width: 60px;
   height: 55px;
@@ -387,6 +411,7 @@ body {
   font-weight: 700;
   line-height: 15px;
   align-items: center;
+  text-wrap-mode: nowrap;
 }
 .icp-nav-flag {
   align-items: center;

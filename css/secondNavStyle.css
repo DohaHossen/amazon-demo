@@ -40,7 +40,7 @@
   height: 39px;
   margin: 0;
   padding: 8px 9px;
-  border: 1px solid transparent; /* Prevents layout jump when white border appears on hover */
+  border: 1px solid transparent;
   border-radius: 3px;
   color: #ffffff;
   text-decoration: none;
@@ -161,7 +161,6 @@
   font-size: 14px;
   height: 12px;
   width: auto;
-
   line-height: 12px;
   list-style-image: none;
   list-style-position: outside;
