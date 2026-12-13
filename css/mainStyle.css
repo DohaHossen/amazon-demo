@@ -93,7 +93,6 @@
   overflow-y: hidden;
   text-align: center;
   text-overflow: ellipsis;
-  text-wrap-mode: nowrap;
   white-space-collapse: collapse;
 }
 .qa-link {
@@ -124,7 +123,6 @@
   overflow-x: clip;
   overflow-y: clip;
   text-align: center;
-  text-wrap-mode: nowrap;
   white-space-collapse: collapse;
   transition: filter 0.15s ease;
 }
@@ -137,7 +135,6 @@
   font-size: 12px;
   line-height: 16px !important;
   text-align: center;
-  text-wrap-mode: nowrap;
   white-space-collapse: collapse;
 }
 
@@ -308,7 +305,6 @@
   overflow-wrap: break-word;
   padding-top: 2px;
   text-align: center;
-  text-wrap-mode: nowrap;
   white-space-collapse: collapse;
 }
 .a-main-image-col {
@@ -412,10 +408,7 @@
   position: relative;
   height: 212px;
   width: 273px;
-  padding-left: 18px;
-  padding-top: 14px;
-  padding-right: 19px;
-  padding-bottom: 14px;
+  padding: 14px 19px 14px 18px;
 }
 .a-text-center {
   box-sizing: border-box;
@@ -505,12 +498,12 @@
   font-family: Arial, sans-serif;
   font-size: 14px;
   height: 14px;
+  width: 16px;
   line-height: 20px;
   margin-right: 5px;
   margin-top: 2px;
   min-width: 16px;
   text-align: left;
-  width: 16px;
 }
 #contextualIngressPtLabel_deliveryShortLine {
   box-sizing: border-box;
@@ -534,13 +527,13 @@
   font-family: Arial, sans-serif;
   font-size: 14px;
   height: 30px;
+  width: 235px;
   line-height: 20px;
   margin: 0px;
   outline: 0px none rgb(15, 17, 17);
   padding: 5px 11px;
   text-align: center;
   white-space-collapse: collapse;
-  width: 235px;
 }
 .a-divider-normal {
   background-color: transparent;
@@ -563,6 +556,7 @@
   display: table-cell;
   font-size: 0;
   height: 32px;
+  width: 237px;
   line-height: 0;
   margin-bottom: 0;
   overflow: hidden;
@@ -572,7 +566,6 @@
   text-decoration: none;
   vertical-align: top;
   white-space: nowrap;
-  width: 237px;
 }
 .a-button-text {
   border: none;
@@ -583,6 +576,7 @@
   font-family: Arial, sans-serif;
   font-size: 14px;
   height: 30px;
+  width: 235px;
   line-height: 20px;
   margin: 0;
   outline: none;
@@ -590,7 +584,6 @@
   text-align: left;
   text-decoration: none;
   white-space: nowrap;
-  width: 235px;
 }
 /*************************** add main center part ******************************************/
 #centerCol {
@@ -598,9 +591,9 @@
   color: rgb(15, 17, 17);
   display: block;
   height: 1551px;
+  width: 581px;
   margin-left: 441px;
   margin-right: 300px;
-  width: 581px;
 }
 #title {
   box-sizing: border-box;
@@ -610,11 +603,11 @@
   font-size: 18px;
   font-weight: 400;
   height: 24px;
+  width: 581px;
   line-height: 24px;
   margin: 0;
   padding: 0;
   text-rendering: optimizelegibility;
-  width: 581px;
 }
 .dp-title-differentiators {
   box-sizing: border-box;
@@ -623,9 +616,9 @@
   font-family: Arial, sans-serif;
   font-size: 14px;
   height: 40px;
+  width: 581px;
   line-height: 20px;
   margin-bottom: 0px;
-  width: 581px;
 }
 .a-color-secondary {
   box-sizing: border-box;
@@ -634,8 +627,8 @@
   font-family: Arial, sans-serif;
   font-size: 14px;
   height: auto;
-  line-height: 20px;
   width: auto;
+  line-height: 20px;
 }
 
 #bylineInfo {
@@ -646,12 +639,12 @@
   font-family: Arial, sans-serif;
   font-size: 14px;
   height: auto;
+  width: auto;
   line-height: 20px;
   text-decoration-color: rgb(33, 98, 161);
   text-decoration-line: none;
   text-decoration-style: solid;
   text-decoration-thickness: auto;
-  width: auto;
 }
 #averageCustomerReviews {
   display: flex;
@@ -694,12 +687,12 @@
   font-size: 14px;
   font-style: italic;
   height: 12px;
+  width: 60px;
   line-height: 20px;
   margin-top: 0.5px;
   position: relative;
   top: 3px;
   vertical-align: text-top;
-  width: 60px;
 }
 .a-icon-alt {
   box-sizing: border-box;
@@ -718,7 +711,6 @@
   overflow-x: hidden;
   overflow-y: hidden;
   position: absolute;
-  text-wrap-mode: nowrap;
   top: 0px;
   white-space-collapse: collapse;
 }
@@ -758,9 +750,6 @@
   line-height: 16px;
 }
 
-/**************/
-
-/*********************/
 .mvt-ac-badge-wrapper {
   box-sizing: border-box;
   display: flex;
@@ -790,7 +779,6 @@
   height: 16px;
   width: 90px;
   line-height: 16px;
-  text-wrap-mode: nowrap;
   white-space-collapse: collapse;
 }
 #availability {
@@ -800,11 +788,11 @@
   font-family: Arial, sans-serif;
   font-size: 14px;
   height: 52px;
+  width: 581px;
   line-height: 20px;
   margin-bottom: 12px;
   margin-top: 0px;
   padding-block-start: 4px;
-  width: 581px;
 }
 .primary-availability-message {
   box-sizing: border-box;
@@ -813,10 +801,10 @@
   font-family: Arial, sans-serif;
   font-size: 18px;
   height: auto;
+  width: auto;
   line-height: 24px;
   text-rendering: optimizeLegibility;
   text-size-adjust: 100%;
-  width: auto;
 }
 .a-size-base {
   box-sizing: border-box;
@@ -834,9 +822,9 @@
   color: rgb(15, 17, 17);
   display: block;
   height: 31px;
+  width: 579px;
   margin: 0;
   padding: 0;
-  width: 579px;
 }
 #color_name_2-announce {
   background-color: rgba(0, 0, 0, 0);
@@ -846,6 +834,7 @@
   cursor: pointer;
   display: block;
   height: 317px;
+  width: 73px;
   list-style: none outside none;
   margin: 0;
   outline: 0px none rgb(15, 17, 17);
@@ -853,7 +842,6 @@
   padding: 0;
   text-align: start;
   white-space: normal;
-  width: 73px;
 }
 .image-swatch-button-with-slots {
   background-color: rgb(33, 98, 161);
@@ -863,12 +851,12 @@
   cursor: pointer;
   display: inline-block;
   height: 319px;
+  width: 75px;
   list-style: none outside none;
   margin: 0;
   overflow: hidden;
   overflow-wrap: break-word;
   padding: 0;
-  width: 75px;
 }
 .a-button-inner {
   background-clip: border-box, border-box;
@@ -890,13 +878,13 @@
   display: flex;
   flex-direction: column;
   height: 317px;
+  width: 73px;
   line-height: 20px;
   list-style: none outside none;
   overflow: hidden;
   overflow-wrap: break-word;
   position: relative;
   text-align: center;
-  width: 73px;
 }
 
 .swatch-image {
@@ -905,6 +893,7 @@
   cursor: pointer;
   display: inline;
   height: 72px;
+  width: 72px;
   list-style: none outside none;
   max-width: 100%;
   min-width: 5px;
@@ -915,7 +904,6 @@
   text-align: start;
   vertical-align: top;
   white-space: normal;
-  width: 72px;
 }
 .img-divider-normal {
   background-color: rgba(0, 0, 0, 0);
@@ -926,14 +914,13 @@
   cursor: pointer;
   display: block;
   height: 1px;
+  width: 69px;
   list-style: none outside none;
   margin: 0 2px;
   overflow: hidden;
   overflow-wrap: break-word;
   text-align: start;
-  unicode-bidi: isolate;
   white-space: normal;
-  width: 69px;
 }
 .swatch-text {
   box-sizing: border-box;
@@ -941,16 +928,12 @@
   cursor: pointer;
   display: block;
   height: 244px;
-  /* margin: 0; */
+  width: 73px;
   margin-bottom: 0;
   overflow-wrap: break-word;
   text-align: start;
   white-space: normal;
-  width: 73px;
-  padding-bottom: 4px;
-  padding-left: 4px;
-  padding-right: 4px;
-  padding-top: 0px;
+  padding: 0 4px 4px;
 }
 
 #twisterAvailability {
@@ -962,12 +945,12 @@
   font-size: 11px;
   font-weight: 400;
   height: auto;
+  width: auto;
   line-height: 16px;
   list-style: none outside none;
   overflow-wrap: break-word;
   text-align: start;
   white-space: normal;
-  width: auto;
 }
 .dimension-values-list {
   box-sizing: border-box;
@@ -975,22 +958,22 @@
   display: flex;
   flex-wrap: wrap;
   height: 61px;
+  width: 581px;
   list-style-type: disc;
   margin: 0;
   padding: 0;
   text-align: start;
-  width: 581px;
 }
 .inline-twister-swatch {
   box-sizing: border-box;
   color: rgb(15, 17, 17);
   display: block;
   height: 57px;
+  width: auto;
   list-style: none outside none;
   margin: 0 4px 4px;
   overflow-wrap: break-word;
   padding-top: 3px;
-  width: auto;
 }
 .size_names-button {
   background-color: rgb(255, 255, 255);
@@ -1001,6 +984,7 @@
   cursor: pointer;
   display: inline-block;
   height: 54px;
+  width: 175px;
   list-style: none outside none;
   margin: 0;
   max-width: 175px;
@@ -1011,7 +995,6 @@
   text-align: center;
   text-decoration: none;
   vertical-align: middle;
-  width: 175px;
 }
 .swatch-title-text-display {
   box-sizing: border-box;
@@ -1021,6 +1004,7 @@
   font-family: Arial, sans-serif;
   font-size: 14px;
   height: 40px;
+  width: 161px;
   line-height: 20px;
   list-style: none outside none;
   overflow: hidden;
@@ -1028,7 +1012,6 @@
   text-align: center;
   text-overflow: ellipsis;
   white-space: normal;
-  width: 161px;
   padding: 5px;
   -webkit-box-orient: vertical;
 }
@@ -1057,6 +1040,7 @@
   cursor: pointer;
   display: inline-block;
   height: 34px;
+  width: 50px;
   list-style: none outside none;
   margin: 0;
   max-width: 175px;
@@ -1067,7 +1051,6 @@
   text-align: center;
   text-decoration: none;
   vertical-align: middle;
-  width: 50px;
 }
 #style_name_1 {
   background-color: rgb(255, 255, 255);
@@ -1077,6 +1060,7 @@
   cursor: pointer;
   display: inline-block;
   height: 34px;
+  width: 104px;
   list-style: none outside none;
   margin: 0;
   max-width: 175px;
@@ -1088,7 +1072,6 @@
   text-align: center;
   text-decoration: none;
   vertical-align: middle;
-  width: 104px;
 }
 .swatch-title-text-single-line {
   align-items: center;
@@ -1100,6 +1083,7 @@
   font-size: 14px;
   font-weight: 400;
   height: 20px;
+  width: auto;
   line-height: 20px;
   padding-top: 8px;
   padding-left: 4px;
@@ -1108,7 +1092,6 @@
   overflow-wrap: break-word;
   text-overflow: ellipsis;
   white-space: normal;
-  width: auto;
 }
 #configuration_0 {
   background-color: rgba(0, 0, 0, 0);
@@ -1136,6 +1119,7 @@
   cursor: pointer;
   display: inline-block;
   height: 54px;
+  width: 142px;
   list-style: none outside none;
   margin: 0;
   max-width: 175px;
@@ -1146,7 +1130,6 @@
   text-align: center;
   text-decoration: none;
   vertical-align: middle;
-  width: 142px;
 }
 #config-1 {
   padding-top: 23px;
@@ -1155,22 +1138,22 @@
   box-sizing: border-box;
   display: block;
   height: 260px;
+  width: 581px;
   margin-bottom: 0px;
   max-height: none;
   overflow: hidden;
   position: relative;
-  width: 581px;
 }
 .a-spacing-top-small {
   box-sizing: border-box;
   display: block;
   height: 394px;
   height: auto;
+  width: 581px;
   padding-bottom: 24px;
   max-height: none;
   overflow: hidden;
   position: relative;
-  width: 581px;
 }
 .a-spacing-micro {
   border-collapse: collapse;
@@ -1192,10 +1175,10 @@
   display: table-row;
   line-height: 20px;
   height: 23px;
+  width: 581px;
   margin-bottom: 8px;
   text-indent: 0;
   vertical-align: middle;
-  width: 581px;
   padding: 0px;
 }
 .a-span3 {
@@ -1245,11 +1228,11 @@
   box-sizing: border-box;
   display: block;
   height: 24px;
+  width: 581px;
   line-height: 20px;
   opacity: 1;
   outline: 0px none rgb(15, 17, 17);
   position: absolute;
-  width: 581px;
   z-index: 1;
 }
 #a-expander-content-fade {
@@ -1258,10 +1241,10 @@
   box-sizing: border-box;
   display: block;
   height: 16px;
+  width: 581px;
   left: 0px;
   position: absolute;
   top: -16px;
-  width: 581px;
 }
 #poToggleButton-declarative {
   align-items: center;
@@ -1270,10 +1253,10 @@
   cursor: pointer;
   display: inline-flex;
   height: 24px;
+  width: auto;
   min-height: 24px;
   text-decoration: none;
   white-space: nowrap;
-  width: auto;
 }
 .a-icon-extender-expand {
   background-image: none;
@@ -1320,10 +1303,10 @@
   font-family: Arial, sans-serif;
   font-size: 14px;
   height: 531px;
+  width: 581px;
   line-height: 20px;
   margin-bottom: 16px;
   margin-top: 8px;
-  width: 581px;
 }
 .a-size-base-plus {
   box-sizing: border-box;
@@ -1333,11 +1316,11 @@
   font-size: 20px;
   font-weight: 700;
   height: 28px;
+  width: 581px;
   line-height: 24px;
   margin: 0;
   padding: 0 0 4px;
   text-rendering: optimizelegibility;
-  width: 581px;
 }
 .a-unordered-list {
   box-sizing: border-box;
@@ -1346,11 +1329,11 @@
   font-family: Arial, sans-serif;
   font-size: 14px;
   height: 488px;
+  width: 563px;
   line-height: 20px;
   list-style-type: disc;
   margin: 0 0 4px 18px;
   padding: 0;
-  width: 563px;
 }
 .a-spacing-mini {
   box-sizing: border-box;
@@ -1359,13 +1342,13 @@
   font-family: Arial, sans-serif;
   font-size: 14px;
   height: 60px;
+  width: 563px;
   min-height: 60px;
   line-height: 20px;
   list-style-image: none;
   list-style-position: outside;
   list-style-type: disc;
   margin: 0 0 4px;
-  width: 563px;
 }
 .a-spacing-mini.more-space {
   min-height: 80px;
@@ -1388,14 +1371,13 @@
   font-family: Arial, sans-serif;
   font-size: 14px;
   height: 20px;
+  width: 20px;
   line-height: 20px;
   margin-right: 4px;
   max-width: 100%;
   overflow: clip;
   overflow-clip-margin: content-box;
-  text-size-adjust: 100%;
   vertical-align: top;
-  width: 20px;
 }
 .tell_amazon_link {
   box-sizing: border-box;
@@ -1433,8 +1415,8 @@
   box-sizing: border-box;
   display: block;
   height: 104px;
-  margin-bottom: 16px;
   width: 1323px;
+  margin-bottom: 16px;
 }
 .a-size-medium {
   box-sizing: border-box;
@@ -1460,12 +1442,12 @@
   display: block;
   float: left;
   height: 68px;
+  width: 422px;
   margin-right: 26px;
   min-height: 1px;
   overflow-x: visible;
   overflow-y: visible;
   text-align: left;
-  width: 422px;
 }
 
 .a-column:nth-child(3n) {
