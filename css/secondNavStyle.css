@@ -1,31 +1,22 @@
+/* ==============================
+  Secondary category bar.
+============================== */
 #nav-main {
   display: flex;
   flex-wrap: nowrap;
-  float: none;
   height: 39px;
   width: 1359px;
-  box-sizing: border-box;
   max-height: 39px;
   padding-left: 11px;
   padding-top: 0px;
   position: static;
-  transform: matrix(1, 0, 0, 1, 0, 0);
   z-index: 4;
-  background-attachment: scroll;
-  background-clip: border-box;
   background-color: rgb(8, 87, 73);
-  background-image: none;
-  background-origin: padding-box;
-  background-position: 0% 0%;
-  background-repeat: repeat;
-  background-size: auto;
 }
 
 .nav-left {
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   display: flex;
-  float: none;
   height: 39px;
   width: 58px;
   margin-right: 0px;
@@ -33,7 +24,6 @@
   position: static;
 }
 #nav-menu {
-  box-sizing: border-box;
   display: flex;
   align-items: center;
   width: 58px;
@@ -45,16 +35,14 @@
   color: #ffffff;
   text-decoration: none;
   cursor: pointer;
+  white-space: nowrap;
 }
 .hm-icon {
   background-image: url(../images/nav-sprite-global-1x-reorg-privacy._CB779528203_.png);
   background-position: -172px -255px;
-  background-repeat: repeat-x;
-  box-sizing: border-box;
-  color: rgb(255, 255, 255);
+  background-repeat: no-repeat;
   cursor: pointer;
   display: inline-block;
-  float: none;
   height: 14px;
   width: 17px;
   position: static;
@@ -70,80 +58,51 @@
   height: 12px;
   line-height: 12px;
   padding-left: 5px;
-  white-space-collapse: collapse;
+  white-space: nowarp;
 }
 .nav-fill {
-  box-sizing: border-box;
   display: flex;
-  flex-basis: auto;
-  flex-grow: 1;
-  flex-shrink: 1;
-  float: none;
+  flex: 1 1 auto;
   height: 39px;
   max-height: 39px;
   width: 1271px;
-  overflow-x: hidden;
-  overflow-y: hidden;
-  position: static;
-  white-space-collapse: collapse;
+  overflow: hidden;
 }
 #nav-xshop {
   align-items: flow-end;
-  box-sizing: border-box;
   display: flex;
-  flex-basis: auto;
-  flex-direction: row;
-  flex-grow: 1;
-  flex-shrink: 1;
+  flex: 1 1 auto;
   flex-wrap: wrap;
   float: none;
   height: 39px;
   max-height: 39px;
   width: 1271px;
   margin: 0px;
-  overflow-x: hidden;
-  overflow-y: hidden;
+  overflow: hidden;
   padding-left: 0px;
-  position: static;
-  white-space-collapse: collapse;
 }
 #nav-ul {
-  box-sizing: border-box;
   display: contents;
   height: auto;
   width: auto;
   list-style-type: disc;
   margin: 0 0 0 18px;
   padding: 0;
-  white-space-collapse: collapse;
 }
 .nav-li {
-  box-sizing: border-box;
-  color: rgb(15, 17, 17);
   display: list-item;
   font-family: Arial, sans-serif;
   font-size: 12px;
   height: 39px;
   line-height: 12px;
-  list-style-image: none;
-  list-style-position: outside;
-  list-style-type: none;
+  list-style: none;
   margin: 0;
-  overflow-wrap: break-word;
-  white-space-collapse: collapse;
 }
 .nav-span {
-  box-sizing: border-box;
   display: inline-block;
   height: 39px;
-  list-style-image: none;
-  list-style-position: outside;
-  list-style-type: none;
-  overflow-wrap: break-word;
   padding: 0 5px;
-  position: relative;
   vertical-align: middle;
-  white-space-collapse: collapse;
 }
 .second-nav-a {
   box-sizing: content-box;
@@ -156,28 +115,17 @@
   height: 12px;
   width: auto;
   line-height: 12px;
-  list-style-image: none;
-  list-style-position: outside;
-  list-style-type: none;
   margin: 5px 0 6px;
   padding: 8px 5px;
   overflow-wrap: break-word;
-  text-decoration-color: rgb(255, 255, 255);
-  text-decoration-line: none;
-  text-decoration-style: solid;
-  text-decoration-thickness: auto;
-  white-space-collapse: collapse;
+  text-decoration: none;
+  white-space: nowrap;
 }
 
 .nav-right {
-  box-sizing: border-box;
   display: flex;
-  flex-basis: auto;
-  flex-grow: 0;
-  flex-shrink: 0;
-  float: none;
+  flex: 0 0 auto;
   height: 39px;
   max-height: 39px;
-  position: static;
   width: 18px;
 }

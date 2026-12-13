@@ -1,0 +1,181 @@
+/* ==============================
+            main left part
+============================== */
+#main-section {
+  display: block;
+  height: 1870px;
+}
+
+#leftCol {
+  display: block;
+  float: left;
+  height: 493px;
+  width: 422px;
+}
+
+#imageBlock {
+  display: block;
+  height: 471px;
+  width: 422px;
+  opacity: 1;
+  position: relative;
+}
+.a-fixed-left-grid {
+  display: block;
+  height: 471px;
+  width: 422px;
+  padding: 0px 0px 0px 40px;
+  position: relative;
+}
+
+#altImsges {
+  display: block;
+  float: left;
+  height: 466px;
+  width: 40px;
+  margin-left: -40px;
+  min-height: 1px;
+  overflow-x: visible;
+  overflow-y: visible;
+  position: relative;
+}
+.a-unsorted-list {
+  display: block;
+  height: 434px;
+  list-style-type: disc;
+  margin: 32px 0 0 0;
+  padding: 0;
+}
+.a-spacing-small {
+  display: list-item;
+  height: 52px;
+  list-style-image: none;
+  list-style-position: outside;
+  list-style-type: none;
+  margin: 0px 0px 8px 0px;
+}
+.a-img {
+  background-color: rgba(0, 0, 0, 0);
+  position: relative;
+  width: 40px;
+  height: 52px;
+  border: 1px solid rgb(136, 140, 140);
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  display: inline-block;
+  list-style: none;
+  overflow-wrap: break-word;
+  overflow: hidden;
+  padding: 0px;
+  text-align: center;
+  vertical-align: middle;
+}
+.a-img:hover {
+  border: 1px solid rgb(33, 98, 161);
+}
+.a-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+#more-img::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(15, 17, 17, 0.65);
+  z-index: 1;
+}
+
+.textMoreImages {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-family: sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+}
+.a-size-mini {
+  color: rgb(86, 89, 89);
+  display: block;
+  font-family: Arial, sans-serif;
+  font-size: 9px;
+  font-weight: 700;
+  height: 18px;
+  width: 40px;
+  line-height: 16px;
+  list-style: none;
+  padding-top: 2px;
+  text-align: center;
+}
+.a-main-image-col {
+  color: rgb(15, 17, 17);
+  display: block;
+  float: left;
+  height: 471px;
+  width: 382px;
+  min-height: 1px;
+  overflow: visible;
+  padding-left: 13px;
+  position: relative;
+}
+.ssf-share-trigger {
+  background-image: url("https://m.media-amazon.com/images/G/01/share-icons/share-std.svg");
+  background-size: cover;
+  color: rgb(33, 98, 161);
+  cursor: pointer;
+  display: block;
+  height: 24px;
+  pointer-events: auto;
+  text-decoration-color: rgb(33, 98, 161);
+  text-decoration-line: none;
+  text-decoration-style: solid;
+  text-decoration-thickness: auto;
+  width: 24px;
+  margin-right: 0;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 10;
+}
+#main-image-container {
+  display: block;
+  height: 307px;
+  width: 258px;
+  max-height: 700px;
+  position: relative;
+}
+#main-watch {
+  max-width: 369px;
+  max-height: 439px;
+}
+
+#canvasCaption {
+  color: rgb(86, 89, 89);
+  display: block;
+  height: 20px;
+  min-height: 20px;
+  text-align: center;
+  width: 368px;
+}
+#a-fullView {
+  color: rgb(33, 98, 161);
+  cursor: pointer;
+  display: inline;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  height: auto;
+  width: auto;
+  line-height: 20px;
+  text-align: center;
+  text-decoration-color: rgb(33, 98, 161);
+  text-decoration-line: none;
+  text-decoration-style: solid;
+  text-decoration-thickness: auto;
+}
