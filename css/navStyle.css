@@ -19,6 +19,8 @@ body {
 ::-webkit-scrollbar-thumb:hover {
   background: #565959;
 }
+/***************************main-nav*******************************/
+
 #navbar {
   box-sizing: border-box;
   display: flex;
@@ -29,16 +31,12 @@ body {
   flex-wrap: nowrap;
   float: none;
   height: 99px;
-  left: 0px;
-  margin-bottom: 0px;
-  margin-left: 0px;
-  margin-right: 0px;
-  margin-top: 0px;
-  min-width: 1360px;
-  position: static;
-  top: 0px;
   width: auto;
-  z-index: 198;
+  min-width: 1360px;
+  left: 0px;
+  top: 0px;
+  margin: 0;
+  position: static;
 }
 #nav-belt {
   display: flex;
@@ -49,10 +47,8 @@ body {
   height: 60px;
   box-sizing: border-box;
   justify-content: space-between;
-  font-size: 14px;
 }
 
-/***************************main-nav*******************************/
 /***************************left part*******************************/
 
 #nav-left {
@@ -64,8 +60,8 @@ body {
 
 #nav-logo {
   display: flex;
-  width: 113px;
   box-sizing: border-box;
+  width: 113px;
 }
 .nav-logo-base {
   background-image: url("../images/nav-sprite-global-1x-reorg-privacy._CB779528203_.png");
@@ -76,29 +72,24 @@ body {
   color: rgb(33, 98, 161);
   cursor: pointer;
   display: block;
-  float: left;
-  font-family: Arial, sans-serif;
-  font-size: 14px;
   height: 33px;
-  line-height: 0px;
-  pointer-events: none;
-  text-indent: -500px;
   width: 97px;
+  text-indent: -500px;
   margin: 17px 0 0 17px;
+  float: left;
 }
 #nav-global-location {
   display: flex;
   flex-wrap: nowrap;
-  width: 193px;
   box-sizing: border-box;
   align-content: center;
   align-items: center;
   box-shadow: none;
-  line-height: 17.5;
   color: rgb(214, 214, 214);
   cursor: pointer;
   float: none;
   height: 50px;
+  width: 193px;
   min-height: 24px;
   margin: 5px 2px 5px 0;
   padding: 0 9px;
@@ -113,12 +104,9 @@ body {
   cursor: pointer;
   display: flex;
   float: none;
-  font-family: Arial, sans-serif;
-  font-size: 14px;
   height: 18px;
   width: 15px;
   left: 2px;
-  line-height: 39px;
   margin-top: 8px;
   position: static;
   top: 8px;
@@ -131,13 +119,10 @@ body {
   flex-direction: column;
   flex-wrap: nowrap;
   float: none;
-  font-family: Arial, sans-serif;
-  font-size: 14px;
   height: 30px;
-  line-height: 39px;
+  width: 52px;
   margin-left: 3px;
   position: static;
-  width: 52px;
 }
 
 .nav-line-1 {
@@ -234,15 +219,11 @@ body {
   color: rgb(15, 17, 17);
   cursor: pointer;
   display: flex;
-  font-family: Arial, sans-serif;
-  font-size: 0px;
-  font-style: italic;
   height: 4px;
-  line-height: 0px;
+  width: 8px;
   position: absolute;
   right: 8px;
   top: 17px;
-  width: 8px;
   border: 4px solid transparent;
   border-top-color: #000;
   border-bottom: 0;
@@ -271,8 +252,6 @@ body {
   background-size: auto;
 }
 #twotabsearchtextbox {
-  border: none;
-  outline: none;
   background-color: rgba(0, 0, 0, 0);
   box-sizing: border-box;
   color: rgb(17, 17, 17);
@@ -290,7 +269,9 @@ body {
   text-align: start;
   text-indent: 8px;
   line-height: 15px;
-  margin: 0px 0px;
+  margin: 0;
+  border: none;
+  outline: none;
   z-index: 9;
 }
 .nav-right-search {
@@ -324,15 +305,10 @@ body {
   flex-shrink: 1;
   float: none;
   height: 42px;
+  width: 45px;
   left: 12px;
   position: static;
-  text-indent: -500px;
-  text-shadow: none;
-  text-size-adjust: 100%;
-  text-wrap-mode: nowrap;
   top: 10px;
-  white-space-collapse: collapse;
-  width: 45px;
 }
 #nav-search-submit-button {
   box-sizing: border-box;
@@ -358,14 +334,10 @@ body {
 
 #nav-right {
   box-sizing: border-box;
-  color: rgb(15, 17, 17);
   display: flex;
   float: none;
-  font-family: Arial, sans-serif;
-  font-size: 14px;
   height: 60px;
   width: 381px;
-  line-height: 12px;
   min-width: auto;
   position: static;
   justify-content: space-around;
@@ -391,8 +363,6 @@ body {
 #icp-nav-flyout {
   box-sizing: border-box;
   display: flex;
-  /* float: none; */
-  /* flex-wrap: nowrap; */
   align-items: center;
   width: 60px;
   height: 55px;
@@ -411,7 +381,6 @@ body {
   font-weight: 700;
   line-height: 15px;
   align-items: center;
-  text-wrap-mode: nowrap;
 }
 .icp-nav-flag {
   align-items: center;
@@ -452,7 +421,6 @@ body {
   align-items: center;
   bottom: 0px;
   box-sizing: border-box;
-  color: rgb(15, 17, 17);
   float: none;
   height: 55px;
   width: 140px;
@@ -472,12 +440,12 @@ body {
   flex-wrap: nowrap;
   float: none;
   height: 50px;
+  width: 125px;
   align-items: center;
   line-height: 44px;
   margin: 0px;
   padding-top: 7px;
   top: 1px;
-  width: 125px;
   text-decoration-color: rgb(15, 17, 17);
   text-decoration-line: none;
   text-decoration-style: solid;
@@ -574,9 +542,10 @@ body {
   cursor: pointer;
   display: flex;
   float: none;
-  font-family: "Amazon Ember", Arial, sans-serif;
+  font-family: Arial, sans-serif;
   font-size: 14px;
   height: 26px;
+  width: 38px;
   left: 10px;
   line-height: 44px;
   margin-top: 11px;
@@ -585,7 +554,6 @@ body {
   padding: 0;
   position: static;
   top: 11px;
-  width: 38px;
 }
 
 #nav-cart-text-container {
@@ -600,9 +568,9 @@ body {
   font-family: Arial, sans-serif;
   font-size: 14px;
   height: 39px;
+  width: 28px;
   justify-content: flow-end;
   line-height: 44px;
   margin-left: 2px;
   padding: 0px;
-  width: 28px;
 }

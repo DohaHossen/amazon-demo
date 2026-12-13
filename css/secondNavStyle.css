@@ -1,9 +1,9 @@
 #nav-main {
   display: flex;
-  width: 1359px;
   flex-wrap: nowrap;
   float: none;
   height: 39px;
+  width: 1359px;
   box-sizing: border-box;
   max-height: 39px;
   padding-left: 11px;
@@ -32,7 +32,7 @@
   max-height: 39px;
   position: static;
 }
-#nav-hamburger-menu {
+#nav-menu {
   box-sizing: border-box;
   display: flex;
   align-items: center;
@@ -70,12 +70,10 @@
   height: 12px;
   line-height: 12px;
   padding-left: 5px;
-  text-wrap-mode: nowrap;
   white-space-collapse: collapse;
 }
 .nav-fill {
   box-sizing: border-box;
-  color: rgb(15, 17, 17);
   display: flex;
   flex-basis: auto;
   flex-grow: 1;
@@ -92,7 +90,6 @@
 #nav-xshop {
   align-items: flow-end;
   box-sizing: border-box;
-  color: rgb(15, 17, 17);
   display: flex;
   flex-basis: auto;
   flex-direction: row;
@@ -114,12 +111,11 @@
   box-sizing: border-box;
   display: contents;
   height: auto;
+  width: auto;
   list-style-type: disc;
   margin: 0 0 0 18px;
   padding: 0;
-  text-wrap-mode: nowrap;
   white-space-collapse: collapse;
-  width: auto;
 }
 .nav-li {
   box-sizing: border-box;
@@ -134,7 +130,6 @@
   list-style-type: none;
   margin: 0;
   overflow-wrap: break-word;
-  text-wrap-mode: nowrap;
   white-space-collapse: collapse;
 }
 .nav-span {
@@ -147,7 +142,6 @@
   overflow-wrap: break-word;
   padding: 0 5px;
   position: relative;
-  text-wrap-mode: nowrap;
   vertical-align: middle;
   white-space-collapse: collapse;
 }
@@ -172,7 +166,6 @@
   text-decoration-line: none;
   text-decoration-style: solid;
   text-decoration-thickness: auto;
-  text-wrap-mode: nowrap;
   white-space-collapse: collapse;
 }
 
