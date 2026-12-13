@@ -1,0 +1,82 @@
+/* ==============================
+            footer
+============================== */
+#navFooter {
+  background-color: rgb(22, 29, 38);
+  color: rgb(255, 255, 255);
+  container-name: navFooter;
+  container-type: inline-size;
+  display: block;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  margin: 0;
+  min-width: 1360px;
+  padding: 0;
+  position: relative;
+  text-align: center;
+  width: 100%;
+}
+
+.navFooterCardContent {
+  color: rgb(255, 255, 255);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  padding: 24px 16px 16px 16px;
+  text-align: center;
+  width: 100%;
+}
+
+.navFooterCardLinks {
+  align-items: center;
+  column-gap: 32px;
+  row-gap: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.navFooterCardLink {
+  align-items: center;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.nav_a {
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+  display: inline-block;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  padding: 2px 0;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.nav_a:hover {
+  text-decoration: underline;
+}
+
+#nav-icon-ccba {
+  background-image: url("../images/nav-sprite-global-1x-reorg-privacy._CB779528203_.png");
+  background-position: -136px -380px;
+  background-repeat: no-repeat;
+  display: inline-block;
+  height: 14px;
+  width: 29px;
+  margin-left: 4px;
+  position: relative;
+  top: 2px;
+}

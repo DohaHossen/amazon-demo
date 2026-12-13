@@ -1,10 +1,10 @@
 * {
+  box-sizing: border-box;
   padding: 0;
   margin: 0;
 }
 body {
-  font-size: 1.6rem;
-  line-height: 1.25;
+  max-width: 100%;
   overflow-y: scroll;
   overflow-x: hidden;
 }
@@ -19,122 +19,100 @@ body {
 ::-webkit-scrollbar-thumb:hover {
   background: #565959;
 }
-/***************************main-nav*******************************/
-
+/* ==============================
+   Main navbar (logo, location, search, account, cart)
+============================== */
 #navbar {
-  box-sizing: border-box;
   display: flex;
-  flex-basis: auto;
   flex-direction: column;
-  flex-grow: 1;
-  flex-shrink: 1;
-  flex-wrap: nowrap;
-  float: none;
+  flex: 1 1 auto;
   height: 99px;
-  width: auto;
-  min-width: 1360px;
-  left: 0px;
-  top: 0px;
+  width: 100%;
   margin: 0;
-  position: static;
 }
 #nav-belt {
   display: flex;
-  background-color: rgba(0, 0, 0, 0);
+  justify-content: space-between;
   background-image: linear-gradient(92.41deg, #003d32, #04734b);
   background-color: rgb(19, 76, 114);
-  width: auto;
+  width: 100%;
   height: 60px;
-  box-sizing: border-box;
-  justify-content: space-between;
 }
 
-/***************************left part*******************************/
-
+/* ==============================
+   Left navbar (logo, location)
+============================== */
 #nav-left {
   display: flex;
-  box-sizing: border-box;
-  width: 216px;
-  gap: 14px;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 10px;
 }
 
 #nav-logo {
   display: flex;
-  box-sizing: border-box;
+  align-items: center;
+  flex-shrink: 0;
   width: 113px;
 }
 .nav-logo-base {
   background-image: url("../images/nav-sprite-global-1x-reorg-privacy._CB779528203_.png");
-  background-position-x: -237px;
-  background-position-y: -295px;
-  background-repeat: repeat-x;
-  box-sizing: border-box;
+  background-position: -237px -295px;
+  background-repeat: no-repeat;
   color: rgb(33, 98, 161);
   cursor: pointer;
   display: block;
   height: 33px;
   width: 97px;
   text-indent: -500px;
-  margin: 17px 0 0 17px;
-  float: left;
+  margin: 9px 0 0 17px;
+  overflow: hidden;
 }
 #nav-global-location {
   display: flex;
   flex-wrap: nowrap;
-  box-sizing: border-box;
-  align-content: center;
   align-items: center;
-  box-shadow: none;
   color: rgb(214, 214, 214);
   cursor: pointer;
-  float: none;
   height: 50px;
-  width: 193px;
   min-height: 24px;
-  margin: 5px 2px 5px 0;
   padding: 0 9px;
+  flex-shrink: 0;
 }
 #nav-packard-glow-loc-icon {
   background-image: url("../images/nav-sprite-global-1x-reorg-privacy._CB779528203_.png");
-  background-position-x: -71px;
-  background-position-y: -378px;
-  background-repeat: repeat-x;
-  box-sizing: border-box;
+  background-position: -71px -378px;
+  background-repeat: no-repeat;
   color: rgb(214, 214, 214);
   cursor: pointer;
   display: flex;
-  float: none;
   height: 18px;
   width: 15px;
+  flex-shrink: 0;
   left: 2px;
   margin-top: 8px;
-  position: static;
   top: 8px;
 }
 #glow-ingress-block {
-  box-sizing: border-box;
   color: rgb(214, 214, 214);
   cursor: pointer;
   display: flex;
   flex-direction: column;
-  flex-wrap: nowrap;
-  float: none;
+  justify-content: center;
   height: 30px;
   width: 52px;
   margin-left: 3px;
-  position: static;
 }
 
 .nav-line-1 {
-  box-sizing: border-box;
   display: flex;
   font-family: Arial, sans-serif;
   cursor: pointer;
   color: white;
   font-size: 12px;
   font-weight: 400;
-  height: 14px;
   line-height: 14px;
+  white-space: nowrap;
 }
 .nav-line-1 .nav-location {
   width: 155px;
@@ -145,15 +123,14 @@ body {
   color: rgb(204, 204, 204);
 }
 .nav-line-2 {
-  box-sizing: border-box;
   color: white;
   cursor: pointer;
   display: flex;
   font-family: Arial, sans-serif;
   font-size: 14px;
   font-weight: 700;
-  height: 16px;
   line-height: 15px;
+  white-space: nowrap;
 }
 .nav-line-2 .nav-location {
   padding-bottom: 1px;
@@ -161,24 +138,19 @@ body {
   width: 155px;
 }
 
-/***************************fill part*******************************/
-
+/* ==============================
+   Center navbar (search)
+============================== */
 #nav-fill {
   display: flex;
-  flex-basis: auto;
-  flex-grow: 1;
-  flex-shrink: 1;
-  box-sizing: border-box;
+  flex: 1 1 auto;
   width: 760px;
   height: 60px;
   margin-left: 5px;
 }
 #nav-search-bar-form {
-  box-sizing: border-box;
   display: flex;
-  flex-basis: 0px;
-  flex-grow: 1;
-  flex-shrink: 1;
+  flex: 1 1 0;
   height: 40px;
   padding: 9px 8px 0 6px;
 }
@@ -189,7 +161,6 @@ body {
 }
 #nav-search-dropdown-card {
   display: flex;
-  box-sizing: border-box;
   align-items: center;
   height: 40px;
   padding-left: 5px;
@@ -198,10 +169,10 @@ body {
   border: 1px solid rgb(230, 230, 230);
   border-right-color: rgb(205, 205, 205);
   border-radius: 4px 0 0 4px;
+  flex-shrink: 0;
 }
 
 #nav-search-label-id {
-  box-sizing: border-box;
   color: rgb(85, 85, 85);
   cursor: pointer;
   display: block;
@@ -233,23 +204,15 @@ body {
   box-sizing: border-box;
   color: rgb(15, 17, 17);
   display: flex;
-  flex-basis: 0px;
-  flex-grow: 1;
-  flex-shrink: 1;
+  flex: 1 1 auto;
   font-family: Arial, sans-serif;
   font-size: 14px;
   height: 40px;
   width: 636px;
   line-height: 12px;
-  position: static;
   top: 5px;
   align-items: center;
-  background-clip: border-box;
   background-color: rgb(255, 255, 255);
-  background-origin: padding-box;
-  background-position: 0% 0%;
-  background-repeat: repeat;
-  background-size: auto;
 }
 #twotabsearchtextbox {
   background-color: rgba(0, 0, 0, 0);
@@ -260,7 +223,6 @@ body {
   display: flex;
   font-family: Arial, sans-serif;
   font-size: 15px;
-  font-stretch: 100%;
   height: 8px;
   width: 636px;
   left: 0px;
@@ -276,75 +238,54 @@ body {
 }
 .nav-right-search {
   background-color: rgb(169, 23, 111);
-  background-image: none;
-  background-position: 0px -381px;
-  background-repeat: repeat-x;
   border: none;
   border-radius: 0 4px 4px 0;
-  box-sizing: border-box;
   cursor: pointer;
   display: flex;
-  float: none;
   height: 40px;
   width: 45px;
-  position: static;
-  right: 0px;
-  top: 5px;
+  flex-shrink: 0;
 }
 #nav-search-submit-text {
   background-image: url("../images/nav-sprite-global-1x-reorg-privacy._CB779528203_.png");
-  background-position-x: -82px;
-  background-position-y: -158px;
-  background-repeat: repeat-x;
-  box-sizing: border-box;
+  background-position: -82px -158px;
+  background-repeat: no-repeat;
   color: rgb(17, 17, 17);
   cursor: pointer;
   display: flex;
-  flex-basis: auto;
-  flex-grow: 1;
-  flex-shrink: 1;
-  float: none;
+  flex: 1 1 auto;
   height: 42px;
   width: 45px;
   left: 12px;
-  position: static;
   top: 10px;
 }
 #nav-search-submit-button {
-  box-sizing: border-box;
-  display: flex;
-  width: 45px;
-  height: 42px;
+  display: block;
+  width: 100%;
+  height: 100%;
   margin: 0;
   padding: 0;
   background: transparent;
   border: none;
   outline: none;
   color: #ffffff;
-  line-height: 1px;
-  text-align: center;
   text-indent: -1000px;
-  white-space: nowrap;
-  overflow: clip;
-  user-select: none;
+  overflow: hidden;
   cursor: pointer;
-  transition: all 0.1s linear;
 }
-/***************************rigth part*******************************/
-
+/* ==============================
+   Right navbar (account, cart)
+============================== */
 #nav-right {
-  box-sizing: border-box;
   display: flex;
-  float: none;
   height: 60px;
   width: 381px;
   min-width: auto;
-  position: static;
   justify-content: space-around;
+  flex-shrink: 0;
 }
 #nav-tools {
   display: flex;
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   float: none;
   height: 58px;
@@ -352,16 +293,10 @@ body {
   margin-top: 5px;
   margin-left: 5px;
   padding: 3px 0 0;
-  position: static;
-  text-decoration-color: rgb(15, 17, 17);
-  text-decoration-line: none;
-  text-decoration-style: solid;
-  text-decoration-thickness: auto;
   gap: 5px;
 }
 
 #icp-nav-flyout {
-  box-sizing: border-box;
   display: flex;
   align-items: center;
   width: 60px;
@@ -370,7 +305,6 @@ body {
 }
 
 .nav-line {
-  box-sizing: border-box;
   color: rgb(255, 255, 255);
   display: flex;
   height: 55px;
@@ -381,13 +315,13 @@ body {
   font-weight: 700;
   line-height: 15px;
   align-items: center;
+  white-space: nowrap;
 }
 .icp-nav-flag {
   align-items: center;
   background-image: url("../images/lS7Dfi6bKlLiBST.png");
   background-position-x: 0px;
   background-position-y: -130px;
-  box-sizing: border-box;
   color: rgb(255, 255, 255);
   cursor: pointer;
   display: flex;
@@ -420,25 +354,17 @@ body {
   display: flex;
   align-items: center;
   bottom: 0px;
-  box-sizing: border-box;
-  float: none;
   height: 55px;
   width: 140px;
   left: 0px;
-  text-decoration-color: rgb(15, 17, 17);
-  text-decoration-line: none;
-  text-decoration-style: solid;
-  text-decoration-thickness: auto;
 }
 #nav-a-accountList {
   display: flex;
   flex-direction: column;
-  box-sizing: border-box;
   color: rgb(214, 214, 214);
   cursor: pointer;
   flex-shrink: 0;
   flex-wrap: nowrap;
-  float: none;
   height: 50px;
   width: 125px;
   align-items: center;
@@ -446,10 +372,8 @@ body {
   margin: 0px;
   padding-top: 7px;
   top: 1px;
-  text-decoration-color: rgb(15, 17, 17);
-  text-decoration-line: none;
-  text-decoration-style: solid;
-  text-decoration-thickness: auto;
+  text-decoration: none;
+  white-space: nowrap;
 }
 
 .nav-a {
@@ -463,61 +387,44 @@ body {
   margin-left: 2px;
 }
 #nav-orders {
-  box-sizing: border-box;
   color: rgb(214, 214, 214);
   cursor: pointer;
   display: flex;
   flex-direction: column;
   flex-shrink: 0;
-  flex-wrap: nowrap;
-  float: none;
   height: 50px;
   width: 70px;
   justify-content: center;
   align-items: left;
-  text-decoration-color: rgb(214, 214, 214);
-  text-decoration-line: none;
-  text-decoration-style: solid;
-  text-decoration-thickness: auto;
+  text-decoration: none;
+  white-space: nowrap;
 }
 
 #nav-cart {
-  box-sizing: border-box;
   color: rgb(214, 214, 214);
   cursor: pointer;
   display: flex;
   flex-shrink: 0;
   flex-wrap: nowrap;
-  float: none;
   height: 50px;
   width: 84px;
   justify-content: center;
   margin: 0 11px 0 auto;
   padding: 0 9px 11px;
-  text-decoration-color: rgb(214, 214, 214);
-  text-decoration-line: none;
-  text-decoration-style: solid;
-  text-decoration-thickness: auto;
+  text-decoration: none;
   top: 1px;
+  white-space: nowrap;
 }
 
 #nav-cart-count-container {
-  align-items: flow-start;
-  box-sizing: border-box;
   color: rgb(214, 214, 214);
   cursor: pointer;
-  float: none;
-  justify-content: flow-end;
-  margin: 0px;
-  padding: 0px;
   position: relative;
   display: inline-block;
   width: 38px;
   height: 26px;
 }
 #nav-cart-count {
-  float: none;
-  box-sizing: border-box;
   color: rgb(255, 255, 255);
   cursor: pointer;
   font-family: Arial, sans-serif;
@@ -534,37 +441,27 @@ body {
 .nav-cart-icon {
   align-items: center;
   background-image: url(../images/nav-sprite-global-1x-reorg-privacy._CB779528203_.png);
-  background-position-x: -10px;
-  background-position-y: -340px;
-  background-repeat: repeat-x;
-  box-sizing: border-box;
+  background-position: -10px -340px;
+  background-repeat: no-repeat;
   color: rgb(214, 214, 214);
   cursor: pointer;
   display: flex;
-  float: none;
-  font-family: Arial, sans-serif;
-  font-size: 14px;
   height: 26px;
   width: 38px;
   left: 10px;
-  line-height: 44px;
   margin-top: 11px;
-  overflow-x: hidden;
-  overflow-y: hidden;
+  overflow: hidden;
   padding: 0;
   position: static;
   top: 11px;
 }
 
 #nav-cart-text-container {
-  align-items: flow-start;
-  box-sizing: border-box;
   color: rgb(214, 214, 214);
   cursor: pointer;
   display: flex;
   flex-direction: column;
   flex-wrap: nowrap;
-  float: none;
   font-family: Arial, sans-serif;
   font-size: 14px;
   height: 39px;

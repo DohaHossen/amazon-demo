@@ -1,593 +1,7 @@
-/*************************** add top part (apple watch family) ******************************************/
-
-#dp {
-  background-color: rgb(255, 255, 255);
-  box-sizing: border-box;
-  height: auto;
-  max-width: 1500px;
-  min-width: 1000px;
-  margin: 0px;
-}
-#above-dp-container {
-  box-sizing: border-box;
-  display: block;
-  height: 20px;
-  width: 1359px;
-  margin: -20px -18px 0px -18px;
-  padding-bottom: 20px;
-}
-#dp-container {
-  box-sizing: border-box;
-  display: block;
-  height: auto;
-  min-width: 996px;
-  margin: 20px 0px 0px 0px;
-  padding: 0px 18px 18px 18px;
-}
-#appleFamilyStripe_feature {
-  box-sizing: border-box;
-  display: block;
-  height: 159px;
-  width: 1323px;
-}
-.apple-brand-showcase_family {
-  background-color: #fafafa;
-  box-shadow: rgba(0, 0, 0, 0.05) 0px 14px 20px -14px inset;
-  box-sizing: border-box;
-  display: flex;
-  justify-content: center;
-  height: 139px;
-}
-.qa-title {
-  border-image-outset: 0;
-  border-image-repeat: stretch;
-  border-image-slice: 100%;
-  border-image-source: none;
-  border-image-width: 1;
-  border: none;
-  box-sizing: border-box;
-  display: inline;
-  height: 117px;
-  width: 173px;
-  max-width: 100%;
-  overflow-clip-margin: content-box;
-  overflow-x: clip;
-  overflow-y: clip;
-  vertical-align: top;
-}
-.qa-showcase {
-  box-sizing: border-box;
-  display: flex;
-  flex-shrink: 1;
-  height: 139px;
-  width: 1149px;
-  justify-content: space-evenly;
-  margin-bottom: 0px;
-  min-width: 0px;
-}
-.qa-showcase-item {
-  box-sizing: border-box;
-  display: block;
-  flex-basis: 0%;
-  flex-grow: 1;
-  flex-shrink: 1;
-  font-family: Arial, sans-serif;
-  font-size: 14px;
-  height: 139px;
-  line-height: 20px;
-  margin-left: 3px;
-  margin-right: 3px;
-  min-width: 85px;
-  width: 158px;
-  position: relative;
-  text-align: center;
-}
-.apple-item {
-  box-sizing: border-box;
-  display: block;
-  height: 101px;
-  width: 158px;
-  margin-bottom: 0px;
-  margin-top: 8px;
-  overflow-x: hidden;
-  overflow-y: hidden;
-  text-align: center;
-  text-overflow: ellipsis;
-  white-space-collapse: collapse;
-}
-.qa-link {
-  text-decoration-color: rgb(0, 102, 192);
-  text-decoration-line: none;
-  text-decoration-style: solid;
-  text-decoration-thickness: auto;
-}
-.qa-image {
-  border-image-outset: 0;
-  border-image-repeat: stretch;
-  border-image-slice: 100%;
-  border-image-source: none;
-  border-image-width: 1;
-  border: none;
-  box-sizing: border-box;
-  color: rgb(0, 102, 192);
-  cursor: pointer;
-  display: block;
-  height: 85px;
-  width: 85px;
-  margin-bottom: 0px;
-  margin-left: 36.5px;
-  margin-right: 36.5px;
-  margin-top: 0px;
-  max-width: 100%;
-  overflow-clip-margin: content-box;
-  overflow-x: clip;
-  overflow-y: clip;
-  text-align: center;
-  white-space-collapse: collapse;
-  transition: filter 0.15s ease;
-}
-.qa-item-title {
-  box-sizing: border-box;
-  color: rgb(0, 102, 192);
-  cursor: pointer;
-  display: inline;
-  font-family: Arial, sans-serif;
-  font-size: 12px;
-  line-height: 16px !important;
-  text-align: center;
-  white-space-collapse: collapse;
-}
-
-.qa-showcase-item:hover .qa-item-title {
-  color: rgb(199, 81, 31);
-}
-
-.qa-tooltip {
-  position: absolute;
-  top: 125px;
-  left: 50%;
-  transform: translateX(-50%);
-  padding: 10px 16px;
-  background-color: #ffffff;
-  color: #0f1111;
-  font-family: Arial, sans-serif;
-  font-size: 16px;
-  border: 1px solid #d5d9d9;
-  border-radius: 6px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
-  white-space: nowrap;
-  z-index: 100;
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-  transition: opacity 0.15s ease;
-}
-
-.qa-showcase-item:hover .qa-tooltip {
-  opacity: 1;
-  visibility: visible;
-}
-
-.qa-showcase-item:hover .qa-image {
-  filter: brightness(1.09);
-}
-#main-section {
-  display: block;
-  height: 1870px;
-}
-/*************************** add main left part ******************************************/
-
-#leftCol {
-  box-sizing: border-box;
-  display: block;
-  float: left;
-  height: 493px;
-  width: 422px;
-}
-
-#imageBlock {
-  box-sizing: border-box;
-  display: block;
-  height: 471px;
-  width: 422px;
-  opacity: 1;
-  pointer-events: auto;
-  position: relative;
-}
-.a-fixed-left-grid {
-  box-sizing: border-box;
-  display: block;
-  height: 471px;
-  width: 422px;
-  padding: 0px 0px 0px 40px;
-  pointer-events: auto;
-  position: relative;
-}
-
-#altImsges {
-  box-sizing: border-box;
-  display: block;
-  float: left;
-  height: 466px;
-  width: 40px;
-  margin-left: -40px;
-  min-height: 1px;
-  overflow-x: visible;
-  overflow-y: visible;
-  position: relative;
-}
-.a-unsorted-list {
-  box-sizing: border-box;
-  display: block;
-  height: 434px;
-  list-style-type: disc;
-  margin: 32px 0 0 0;
-  padding: 0;
-}
-.a-spacing-small {
-  box-sizing: border-box;
-  display: list-item;
-  height: 52px;
-  list-style-image: none;
-  list-style-position: outside;
-  list-style-type: none;
-  margin: 0px 0px 8px 0px;
-  overflow-wrap: break-word;
-}
-.a-img {
-  background-color: rgba(0, 0, 0, 0);
-  position: relative;
-  width: 40px;
-  height: 52px;
-  border: 1px solid rgb(136, 140, 140);
-  border-radius: 12px;
-  overflow: hidden;
-  box-sizing: border-box;
-  cursor: pointer;
-  display: inline-block;
-  list-style-image: none;
-  list-style-position: outside;
-  list-style-type: none;
-  overflow-wrap: break-word;
-  overflow: hidden;
-  padding: 0px;
-  pointer-events: auto;
-  text-align: center;
-  text-decoration-color: rgb(15, 17, 17);
-  text-decoration-line: none;
-  text-decoration-style: solid;
-  text-decoration-thickness: auto;
-  vertical-align: middle;
-}
-.a-img:hover {
-  border: 1px solid rgb(33, 98, 161);
-}
-.a-img img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
-#more-img::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-color: rgba(15, 17, 17, 0.65);
-  z-index: 1;
-}
-
-.textMoreImages {
-  position: absolute;
-  inset: 0;
-  z-index: 2;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: #ffffff;
-  font-family: sans-serif;
-  font-size: 14px;
-  font-weight: 700;
-}
-.a-size-mini {
-  box-sizing: border-box;
-  color: rgb(86, 89, 89);
-  display: block;
-  font-family: Arial, sans-serif;
-  font-size: 9px;
-  font-weight: 700;
-  height: 18px;
-  width: 40px;
-  line-height: 16px;
-  list-style-image: none;
-  list-style-position: outside;
-  list-style-type: none;
-  overflow-wrap: break-word;
-  padding-top: 2px;
-  text-align: center;
-  white-space-collapse: collapse;
-}
-.a-main-image-col {
-  box-sizing: border-box;
-  color: rgb(15, 17, 17);
-  display: block;
-  float: left;
-  height: 471px;
-  width: 382px;
-  min-height: 1px;
-  overflow-x: visible;
-  overflow-y: visible;
-  padding-left: 13px;
-  position: relative;
-}
-.ssf-share-trigger {
-  background-image: url("https://m.media-amazon.com/images/G/01/share-icons/share-std.svg");
-  background-size: cover;
-  box-sizing: border-box;
-  color: rgb(33, 98, 161);
-  cursor: pointer;
-  display: block;
-  height: 24px;
-  pointer-events: auto;
-  text-decoration-color: rgb(33, 98, 161);
-  text-decoration-line: none;
-  text-decoration-style: solid;
-  text-decoration-thickness: auto;
-  width: 24px;
-  margin-right: 0;
-  position: absolute;
-  top: 10px;
-  right: 10px;
-  z-index: 10;
-}
-#main-image-container {
-  border-collapse: collapse;
-  box-sizing: border-box;
-  display: block;
-  height: 307px;
-  width: 258px;
-  max-height: 700px;
-  pointer-events: auto;
-  position: relative;
-}
-#main-watch {
-  max-width: 369px;
-  max-height: 439px;
-}
-
-#canvasCaption {
-  box-sizing: border-box;
-  color: rgb(86, 89, 89);
-  display: block;
-  height: 20px;
-  min-height: 20px;
-  text-align: center;
-  width: 368px;
-}
-#a-fullView {
-  box-sizing: border-box;
-  color: rgb(33, 98, 161);
-  cursor: pointer;
-  display: inline;
-  font-family: Arial, sans-serif;
-  font-size: 14px;
-  height: auto;
-  width: auto;
-  line-height: 20px;
-  text-align: center;
-  text-decoration-color: rgb(33, 98, 161);
-  text-decoration-line: none;
-  text-decoration-style: solid;
-  text-decoration-thickness: auto;
-}
-/*************************** add main rigth part ******************************************/
-
-/*******************right part*********************/
-#rightCol {
-  box-sizing: border-box;
-  display: block;
-  float: right;
-  height: 228px;
-  width: 275px;
-  margin-left: 20px;
-}
-#outOfStock {
-  background-color: rgb(255, 255, 255);
-  border: 1px solid rgb(213, 217, 217);
-  border-radius: 8px;
-  box-sizing: border-box;
-  display: block;
-  width: 275px;
-  height: 214px;
-}
-.a-box-inner {
-  border-radius: 8px;
-  box-sizing: border-box;
-  display: block;
-  min-height: 212px;
-  position: relative;
-  height: 212px;
-  width: 273px;
-  padding: 14px 19px 14px 18px;
-}
-.a-text-center {
-  box-sizing: border-box;
-  color: rgb(15, 17, 17);
-  display: inline-block;
-  font-family: Arial, sans-serif;
-  font-size: 14px;
-  line-height: 20px;
-  margin-bottom: 8px;
-  min-height: 131px;
-  text-align: center;
-  width: 100%;
-}
-.a-text-bold {
-  font-weight: 700;
-}
-
-.a-section-button {
-  background-color: rgb(255, 216, 20);
-  border: 1px solid rgb(255, 216, 20);
-  border-radius: 100px;
-  box-sizing: border-box;
-  color: rgb(15, 17, 17);
-  cursor: pointer;
-  display: inline-block;
-  font-family: Arial, sans-serif;
-  font-size: 14px;
-  height: 32px;
-  width: 237px;
-  line-height: 20px;
-  overflow: hidden;
-  padding: 0px;
-  text-align: center;
-  text-decoration: none solid rgb(15, 17, 17);
-  vertical-align: middle;
-}
-.a-button-input {
-  background-color: transparent;
-  border: 0;
-  box-sizing: border-box;
-  color: transparent;
-  cursor: pointer;
-  display: block;
-  font-family: Arial, sans-serif;
-  font-size: 14px;
-  height: 30px;
-  left: 0;
-  line-height: 19px;
-  margin: 0;
-  opacity: 0.01;
-  outline: 0;
-  overflow: clip;
-  padding: 1px 6px;
-  position: absolute;
-  text-align: center;
-  top: 0;
-  transition: all 0.1s linear;
-  user-select: none;
-  white-space: nowrap;
-  width: 235px;
-  z-index: 20;
-}
-#contextualIngressPtLink {
-  box-sizing: border-box;
-  cursor: pointer;
-  display: inline-block;
-  text-align: center;
-  text-decoration: none;
-  margin-top: 5px;
-}
-#contextualIngressPt {
-  box-sizing: border-box;
-  cursor: pointer;
-  display: flex;
-  height: 18px;
-  text-align: left;
-}
-#contextualIngressPtPin {
-  background: url("https://m.media-amazon.com/images/S/sash/kIT-Lj9i1Bch8yi.png")
-    50% 50% / auto no-repeat;
-  box-sizing: border-box;
-  color: rgb(33, 98, 161);
-  cursor: pointer;
-  display: block;
-  filter: none;
-  float: left;
-  font-family: Arial, sans-serif;
-  font-size: 14px;
-  height: 14px;
-  width: 16px;
-  line-height: 20px;
-  margin-right: 5px;
-  margin-top: 2px;
-  min-width: 16px;
-  text-align: left;
-}
-#contextualIngressPtLabel_deliveryShortLine {
-  box-sizing: border-box;
-  color: rgb(33, 98, 161);
-  cursor: pointer;
-  display: inline;
-  font-family: Arial, sans-serif;
-  font-size: 12px;
-  height: 18px;
-  line-height: 18px;
-  text-align: left;
-  width: 96px;
-}
-#exportAlternativeTriggerButton-announce {
-  background-color: rgba(0, 0, 0, 0);
-  border: 0px none rgb(15, 17, 17);
-  box-sizing: border-box;
-  color: rgb(15, 17, 17);
-  cursor: pointer;
-  display: block;
-  font-family: Arial, sans-serif;
-  font-size: 14px;
-  height: 30px;
-  width: 235px;
-  line-height: 20px;
-  margin: 0px;
-  outline: 0px none rgb(15, 17, 17);
-  padding: 5px 11px;
-  text-align: center;
-  white-space-collapse: collapse;
-}
-.a-divider-normal {
-  background-color: transparent;
-  border: 0;
-  border-top: 1px solid rgb(213, 217, 217);
-  box-sizing: border-box;
-  color: rgb(128, 128, 128);
-  display: block;
-  height: 1px;
-  margin: 0 0 12px 0;
-  overflow: hidden;
-  width: auto;
-}
-#wishListMainButton {
-  background-color: rgb(255, 255, 255);
-  border: 1px solid rgb(136, 140, 140);
-  border-radius: 8px;
-  box-sizing: border-box;
-  cursor: pointer;
-  display: table-cell;
-  font-size: 0;
-  height: 32px;
-  width: 237px;
-  line-height: 0;
-  margin-bottom: 0;
-  overflow: hidden;
-  padding: 0;
-  position: relative;
-  text-align: center;
-  text-decoration: none;
-  vertical-align: top;
-  white-space: nowrap;
-}
-.a-button-text {
-  border: none;
-  box-sizing: border-box;
-  color: rgb(15, 17, 17);
-  cursor: pointer;
-  display: block;
-  font-family: Arial, sans-serif;
-  font-size: 14px;
-  height: 30px;
-  width: 235px;
-  line-height: 20px;
-  margin: 0;
-  outline: none;
-  padding: 5px 11px;
-  text-align: left;
-  text-decoration: none;
-  white-space: nowrap;
-}
-/*************************** add main center part ******************************************/
+/* ==============================
+            main center part
+============================== */
 #centerCol {
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   display: block;
   height: 1551px;
@@ -596,7 +10,6 @@
   margin-right: 300px;
 }
 #title {
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   display: block;
   font-family: Arial, sans-serif;
@@ -610,7 +23,6 @@
   text-rendering: optimizelegibility;
 }
 .dp-title-differentiators {
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   display: block;
   font-family: Arial, sans-serif;
@@ -621,7 +33,6 @@
   margin-bottom: 0px;
 }
 .a-color-secondary {
-  box-sizing: border-box;
   color: rgb(86, 89, 89);
   display: inline;
   font-family: Arial, sans-serif;
@@ -632,7 +43,6 @@
 }
 
 #bylineInfo {
-  box-sizing: border-box;
   color: rgb(33, 98, 161);
   cursor: pointer;
   display: block;
@@ -653,7 +63,6 @@
 }
 
 .a-declarative {
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   display: inline;
   font-family: Arial, sans-serif;
@@ -664,7 +73,6 @@
 }
 
 .a-color-base {
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   cursor: pointer;
   display: inline;
@@ -679,7 +87,6 @@
   background-position: -2px -426px;
   background-repeat: no-repeat;
   background-size: 512px 512px;
-  box-sizing: border-box;
   color: rgb(33, 98, 161);
   cursor: pointer;
   display: inline-block;
@@ -695,7 +102,6 @@
   vertical-align: text-top;
 }
 .a-icon-alt {
-  box-sizing: border-box;
   clip-path: circle(0px);
   color: rgb(33, 98, 161);
   cursor: pointer;
@@ -708,18 +114,15 @@
   left: 0px;
   line-height: 20px;
   opacity: 0;
-  overflow-x: hidden;
-  overflow-y: hidden;
+  overflow: hidden;
   position: absolute;
   top: 0px;
-  white-space-collapse: collapse;
 }
 .a-icon-popover {
   background-image: url(https://m.media-amazon.com/images/S/sash/hlZiO0xl6zRhrXo.png);
   background-position: -358px -354px;
   background-repeat: no-repeat;
   background-size: 512px 512px;
-  box-sizing: border-box;
   color: rgb(33, 98, 161);
   cursor: pointer;
   display: inline-block;
@@ -729,7 +132,6 @@
   vertical-align: text-top;
 }
 .a-letter-space {
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   display: inline-block;
   font-family: Arial, sans-serif;
@@ -739,7 +141,6 @@
   line-height: 20px;
 }
 #acrCustomerReviewText {
-  box-sizing: border-box;
   color: rgb(33, 98, 161);
   cursor: pointer;
   display: inline;
@@ -751,7 +152,6 @@
 }
 
 .mvt-ac-badge-wrapper {
-  box-sizing: border-box;
   display: flex;
   flex-wrap: nowrap;
   align-items: center;
@@ -771,7 +171,6 @@
   border-color: #161d26 !important;
 }
 .a-size-small {
-  box-sizing: border-box;
   color: rgb(255, 255, 255);
   display: block;
   font-family: Arial, sans-serif;
@@ -782,7 +181,6 @@
   white-space-collapse: collapse;
 }
 #availability {
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   display: block;
   font-family: Arial, sans-serif;
@@ -795,7 +193,6 @@
   padding-block-start: 4px;
 }
 .primary-availability-message {
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   display: inline;
   font-family: Arial, sans-serif;
@@ -807,7 +204,6 @@
   text-size-adjust: 100%;
 }
 .a-size-base {
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   cursor: pointer;
   display: inline;
@@ -829,7 +225,6 @@
 #color_name_2-announce {
   background-color: rgba(0, 0, 0, 0);
   border: 0px none rgb(15, 17, 17);
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   cursor: pointer;
   display: block;
@@ -847,7 +242,6 @@
   background-color: rgb(33, 98, 161);
   border: 1px solid rgb(33, 98, 161);
   border-radius: 8px;
-  box-sizing: border-box;
   cursor: pointer;
   display: inline-block;
   height: 319px;
@@ -872,7 +266,6 @@
   background-size: auto, auto;
   border-radius: 7px;
   box-shadow: rgb(33, 98, 161) 0px 0px 0px 2px inset;
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   cursor: pointer;
   display: flex;
@@ -889,7 +282,6 @@
 
 .swatch-image {
   border: 0px none rgb(15, 17, 17);
-  box-sizing: border-box;
   cursor: pointer;
   display: inline;
   height: 72px;
@@ -909,7 +301,6 @@
   background-color: rgba(0, 0, 0, 0);
   border: 0px inset rgb(213, 217, 217);
   border-top: 1px solid rgb(213, 217, 217);
-  box-sizing: border-box;
   color: rgb(128, 128, 128);
   cursor: pointer;
   display: block;
@@ -923,7 +314,6 @@
   white-space: normal;
 }
 .swatch-text {
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   cursor: pointer;
   display: block;
@@ -937,7 +327,6 @@
 }
 
 #twisterAvailability {
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   cursor: pointer;
   display: inline;
@@ -953,7 +342,6 @@
   white-space: normal;
 }
 .dimension-values-list {
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   display: flex;
   flex-wrap: wrap;
@@ -965,7 +353,6 @@
   text-align: start;
 }
 .inline-twister-swatch {
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   display: block;
   height: 57px;
@@ -979,7 +366,6 @@
   background-color: rgb(255, 255, 255);
   border: 1px solid rgb(136, 140, 140);
   border-radius: 8px;
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   cursor: pointer;
   display: inline-block;
@@ -997,7 +383,6 @@
   vertical-align: middle;
 }
 .swatch-title-text-display {
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   cursor: pointer;
   display: block;
@@ -1035,7 +420,6 @@
   background-color: rgb(237, 248, 255);
   border: 3px solid rgb(33, 98, 161);
   border-radius: 8px;
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   cursor: pointer;
   display: inline-block;
@@ -1056,7 +440,6 @@
   background-color: rgb(255, 255, 255);
   border: 1px solid rgb(136, 140, 140);
   border-radius: 8px;
-  box-sizing: border-box;
   cursor: pointer;
   display: inline-block;
   height: 34px;
@@ -1075,7 +458,6 @@
 }
 .swatch-title-text-single-line {
   align-items: center;
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   cursor: pointer;
   display: flex;
@@ -1097,7 +479,6 @@
   background-color: rgba(0, 0, 0, 0);
   border: 1px solid rgb(136, 140, 140);
   border-radius: 8px;
-  box-sizing: border-box;
   cursor: pointer;
   display: block;
   height: 52px;
@@ -1115,7 +496,6 @@
   background-color: rgb(237, 248, 255);
   border: 3px solid rgb(33, 98, 161);
   border-radius: 8px;
-  box-sizing: border-box;
   cursor: pointer;
   display: inline-block;
   height: 54px;
@@ -1135,7 +515,6 @@
   padding-top: 23px;
 }
 #poExpander {
-  box-sizing: border-box;
   display: block;
   height: 260px;
   width: 581px;
@@ -1145,7 +524,6 @@
   position: relative;
 }
 .a-spacing-top-small {
-  box-sizing: border-box;
   display: block;
   height: 394px;
   height: auto;
@@ -1158,7 +536,6 @@
 .a-spacing-micro {
   border-collapse: collapse;
   border-spacing: 0px;
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   line-height: 20px;
   display: table;
@@ -1171,7 +548,6 @@
   border-collapse: collapse;
   border-color: rgb(15, 17, 17);
   border-spacing: 2px;
-  box-sizing: border-box;
   display: table-row;
   line-height: 20px;
   height: 23px;
@@ -1184,7 +560,6 @@
 .a-span3 {
   border-collapse: collapse;
   border-spacing: 2px;
-  box-sizing: border-box;
   display: table-cell;
   float: none;
   line-height: 20px;
@@ -1198,7 +573,6 @@
 .a-span9 {
   border-collapse: collapse;
   border-spacing: 2px;
-  box-sizing: border-box;
   display: table-cell;
   float: none;
   height: 46px;
@@ -1211,7 +585,6 @@
 .po-break-word {
   border-collapse: collapse;
   border-spacing: 2px;
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   display: inline;
   font-family: Arial, sans-serif;
@@ -1225,7 +598,6 @@
 #poToggleButton {
   background-color: rgb(255, 255, 255);
   bottom: 0;
-  box-sizing: border-box;
   display: block;
   height: 24px;
   width: 581px;
@@ -1238,7 +610,6 @@
 #a-expander-content-fade {
   background: linear-gradient(rgba(141, 65, 65, 0), rgb(255, 255, 255)) 0% 0% /
     auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);
-  box-sizing: border-box;
   display: block;
   height: 16px;
   width: 581px;
@@ -1248,7 +619,6 @@
 }
 #poToggleButton-declarative {
   align-items: center;
-  box-sizing: border-box;
   color: rgb(33, 98, 161);
   cursor: pointer;
   display: inline-flex;
@@ -1266,7 +636,6 @@
   border: 0px solid rgb(15, 17, 17);
   border-bottom-width: 2px;
   border-right-width: 2px;
-  box-sizing: border-box;
   color: rgb(33, 98, 161);
   cursor: pointer;
   display: inline-block;
@@ -1284,7 +653,6 @@
   vertical-align: baseline;
 }
 .a-expander-prompt {
-  box-sizing: border-box;
   color: rgb(33, 98, 161);
   cursor: pointer;
   display: inline;
@@ -1294,10 +662,11 @@
   width: auto;
   overflow-wrap: break-word;
 }
+/* ==============================
+        about item section
+============================== */
 
-/**********about item section************/
 #feature-bullets {
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   display: block;
   font-family: Arial, sans-serif;
@@ -1309,7 +678,6 @@
   margin-top: 8px;
 }
 .a-size-base-plus {
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   display: block;
   font-family: Arial, sans-serif;
@@ -1323,7 +691,6 @@
   text-rendering: optimizelegibility;
 }
 .a-unordered-list {
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   display: block;
   font-family: Arial, sans-serif;
@@ -1336,7 +703,6 @@
   padding: 0;
 }
 .a-spacing-mini {
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   display: list-item;
   font-family: Arial, sans-serif;
@@ -1345,16 +711,13 @@
   width: 563px;
   min-height: 60px;
   line-height: 20px;
-  list-style-image: none;
-  list-style-position: outside;
-  list-style-type: disc;
+  list-style: none;
   margin: 0 0 4px;
 }
 .a-spacing-mini.more-space {
   min-height: 80px;
 }
 .tell_amazon {
-  box-sizing: border-box;
   display: block;
   height: 20px;
   width: 581px;
@@ -1363,7 +726,6 @@
 }
 .amazon_icon_core_report {
   border: 0px none rgb(15, 17, 17);
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   cursor: pointer;
   display: inline-block;
@@ -1380,7 +742,6 @@
   vertical-align: top;
 }
 .tell_amazon_link {
-  box-sizing: border-box;
   color: rgb(33, 98, 161);
   cursor: pointer;
   display: inline;
@@ -1397,7 +758,6 @@
 .care-img {
   border: 0px none rgb(15, 17, 17);
   border-radius: 0px;
-  box-sizing: border-box;
   color: rgb(15, 17, 17);
   display: inline;
   height: 118px;
@@ -1412,14 +772,12 @@
   margin-top: 20px;
 }
 .a-spacing-medium {
-  box-sizing: border-box;
   display: block;
   height: 104px;
   width: 1323px;
   margin-bottom: 16px;
 }
 .a-size-medium {
-  box-sizing: border-box;
   display: block;
   width: 100%;
   margin: 0 0 8px 0;
@@ -1431,22 +789,19 @@
   text-rendering: optimizeLegibility;
 }
 .a-row {
-  box-sizing: border-box;
   display: block;
   width: 100%;
   line-height: 20px;
 }
 
 .a-column {
-  box-sizing: border-box;
   display: block;
   float: left;
   height: 68px;
   width: 422px;
   margin-right: 26px;
   min-height: 1px;
-  overflow-x: visible;
-  overflow-y: visible;
+  overflow: visible;
   text-align: left;
 }
 
@@ -1454,7 +809,6 @@
   margin-right: 0;
 }
 .a-color-alternate-background {
-  box-sizing: border-box;
   display: block;
   width: 100%;
   background-color: rgb(240, 242, 242);
@@ -1464,7 +818,6 @@
 }
 .a-box-inner-medium {
   position: relative;
-  box-sizing: border-box;
   display: block;
   width: 100%;
   padding: 14px 18px;
@@ -1479,91 +832,4 @@
   height: auto;
   margin: 0;
   padding: 0;
-}
-
-/*****************footer*********************/
-#navFooter {
-  background-color: rgb(22, 29, 38);
-  box-sizing: border-box;
-  color: rgb(255, 255, 255);
-  container-name: navFooter;
-  container-type: inline-size;
-  display: block;
-  font-family: Arial, sans-serif;
-  font-size: 14px;
-  line-height: 20px;
-  margin: 0;
-  min-width: 1360px;
-  padding: 0;
-  position: relative;
-  text-align: center;
-  width: 100%;
-}
-
-.navFooterCardContent {
-  box-sizing: border-box;
-  color: rgb(255, 255, 255);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 8px;
-  font-family: Arial, sans-serif;
-  font-size: 14px;
-  line-height: 20px;
-  padding: 24px 16px 16px 16px;
-  text-align: center;
-  width: 100%;
-}
-
-.navFooterCardLinks {
-  align-items: center;
-  box-sizing: border-box;
-  column-gap: 32px;
-  row-gap: 8px;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  width: 100%;
-}
-
-.navFooterCardLink {
-  align-items: center;
-  box-sizing: border-box;
-  display: flex;
-  margin: 0;
-  padding: 0;
-}
-
-.nav_a {
-  box-sizing: border-box;
-  color: rgb(255, 255, 255);
-  cursor: pointer;
-  display: inline-block;
-  font-family: Arial, sans-serif;
-  font-size: 14px;
-  line-height: 20px;
-  padding: 2px 0;
-  text-align: center;
-  text-decoration: none;
-  white-space: nowrap;
-}
-
-.nav_a:hover {
-  text-decoration: underline;
-}
-
-#nav-icon-ccba {
-  background-image: url("../images/nav-sprite-global-1x-reorg-privacy._CB779528203_.png");
-  background-position: -136px -380px;
-  background-repeat: no-repeat;
-  box-sizing: border-box;
-  display: inline-block;
-  height: 14px;
-  width: 29px;
-  margin-left: 4px;
-  position: relative;
-  top: 2px;
 }

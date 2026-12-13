@@ -1,0 +1,418 @@
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+@media screen and (max-width: 1024px) {
+  #navbar,
+  #nav-main,
+  #dp,
+  #dp-container,
+  #above-dp-container,
+  #appleFamilyStripe_feature,
+  #navFooter {
+    min-width: 100% !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  #above-dp-container {
+    margin: 0 !important;
+    height: auto !important;
+    padding-bottom: 10px !important;
+  }
+
+  /* Make the top Apple Watch Family bar horizontally scrollable */
+  .apple-brand-showcase_family {
+    justify-content: flex-start !important;
+    overflow-x: auto;
+    height: auto !important;
+    padding: 8px 0;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .qa-title {
+    height: 90px !important;
+    width: auto !important;
+    flex-shrink: 0;
+  }
+
+  .qa-showcase {
+    width: auto !important;
+    height: auto !important;
+    flex-shrink: 0;
+  }
+
+  /* Switch 3-column float layout to Flexbox */
+  #main-section {
+    display: flex !important;
+    flex-wrap: wrap;
+    height: auto !important;
+    gap: 20px;
+  }
+
+  #leftCol {
+    float: none !important;
+    width: 48% !important;
+    height: auto !important;
+  }
+
+  #centerCol {
+    float: none !important;
+    width: 48% !important;
+    height: auto !important;
+    margin: 0 !important;
+  }
+
+  #rightCol {
+    float: none !important;
+    width: 100% !important;
+    height: auto !important;
+    margin: 10px 0 0 0 !important;
+  }
+
+  #outOfStock,
+  .a-box-inner {
+    width: 100% !important;
+    height: auto !important;
+    min-height: auto !important;
+  }
+
+  /* Reset fixed widths inside center column */
+  #title,
+  .dp-title-differentiators,
+  #availability,
+  .inline-twister-dim-title,
+  .dimension-values-list,
+  #poExpander,
+  .a-spacing-top-small,
+  .a-spacing-micro,
+  .a-spacing-small-row,
+  #poToggleButton,
+  #a-expander-content-fade,
+  #feature-bullets,
+  .a-size-base-plus,
+  .a-unordered-list,
+  .a-spacing-mini,
+  .tell_amazon {
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  /* Top Brand 3-column cards */
+  .a-spacing-medium {
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .a-row {
+    display: flex !important;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .a-column {
+    float: none !important;
+    width: calc(33.333% - 8px) !important;
+    height: auto !important;
+    margin-right: 0 !important;
+  }
+}
+
+/* ==========================================================================
+   MOBILE VIEW (max-width: 768px) - Amazon Mobile App Style
+   ========================================================================== */
+@media screen and (max-width: 768px) {
+  /* --- 1. Amazon Mobile Header (2-Row Stacked Belt) --- */
+  #navbar {
+    height: auto !important;
+  }
+
+  #nav-belt {
+    flex-wrap: wrap !important;
+    height: auto !important;
+    padding: 6px 8px 10px 8px;
+  }
+
+  #nav-left {
+    width: auto !important;
+    order: 1;
+    align-items: center;
+  }
+
+  #nav-logo {
+    width: auto !important;
+  }
+
+  .nav-logo-base {
+    margin: 6px 0 0 4px !important;
+  }
+
+  /* Hide desktop location from top row; show compact version or hide */
+  #nav-global-location {
+    display: none !important;
+  }
+
+  #nav-right {
+    width: auto !important;
+    height: auto !important;
+    order: 2;
+    margin-left: auto;
+  }
+
+  #nav-tools {
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    align-items: center;
+  }
+
+  /* Hide language & Returns on small screens like Amazon mobile */
+  #icp-nav-flyout,
+  #nav-orders {
+    display: none !important;
+  }
+
+  #nav-link-accountList,
+  #nav-a-accountList {
+    width: auto !important;
+    height: auto !important;
+    padding: 0 4px !important;
+  }
+
+  /* Compact Sign In text */
+  #nav-a-accountList .nav-line-2 {
+    display: none !important;
+  }
+
+  #nav-a-accountList .nav-line-1 {
+    width: auto !important;
+    font-size: 13px !important;
+    font-weight: 700 !important;
+  }
+
+  #nav-cart {
+    width: auto !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 4px !important;
+    align-items: center;
+  }
+
+  #nav-cart-text-container {
+    display: none !important;
+  }
+
+  /* Search bar drops to full width on Row 2 */
+  #nav-fill {
+    order: 3;
+    width: 100% !important;
+    flex-basis: 100% !important;
+    height: 44px !important;
+    margin: 6px 0 0 0 !important;
+  }
+
+  #nav-search-bar-form {
+    padding: 0 !important;
+    width: 100% !important;
+  }
+
+  .nav-fill-search,
+  .nav-search-field,
+  #twotabsearchtextbox {
+    width: 100% !important;
+    flex: 1 !important;
+  }
+
+  #twotabsearchtextbox {
+    height: 38px !important;
+    padding: 0 10px !important;
+  }
+
+  /* Secondary Nav: Horizontal swipeable links */
+  #nav-main {
+    padding-left: 6px !important;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .nav-fill,
+  #nav-xshop {
+    width: auto !important;
+    overflow-x: visible !important;
+    flex-wrap: nowrap !important;
+  }
+
+  .second-nav-a {
+    white-space: nowrap !important;
+    font-size: 13px !important;
+  }
+
+  /* --- 2. Main Product Page Vertical Flow --- */
+  #dp-container {
+    padding: 0 12px 16px 12px !important;
+    margin-top: 8px !important;
+  }
+
+  #main-section {
+    flex-direction: column !important;
+    gap: 12px !important;
+  }
+
+  /* Order: 1. Images -> 2. Title & Options -> 3. Buy Box */
+  #leftCol {
+    order: 1;
+    width: 100% !important;
+  }
+
+  #centerCol {
+    order: 2;
+    width: 100% !important;
+  }
+
+  #rightCol {
+    order: 3;
+    width: 100% !important;
+  }
+
+  /* --- 3. Product Image Gallery (Main image on top, thumbnails below) --- */
+  #imageBlock,
+  .a-fixed-left-grid {
+    width: 100% !important;
+    height: auto !important;
+    padding: 0 !important;
+    display: flex !important;
+    flex-direction: column-reverse !important;
+  }
+
+  .a-main-image-col {
+    float: none !important;
+    width: 100% !important;
+    height: auto !important;
+    padding: 10px 0 !important;
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #main-image-container {
+    width: 100% !important;
+    height: auto !important;
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #main-watch {
+    max-width: 260px !important;
+    max-height: 280px !important;
+    width: auto !important;
+    height: auto !important;
+  }
+
+  #canvasCaption {
+    width: 100% !important;
+    margin-top: 8px;
+  }
+
+  #altImsges {
+    float: none !important;
+    width: 100% !important;
+    height: auto !important;
+    margin: 10px 0 0 0 !important;
+  }
+
+  .a-unsorted-list {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: center;
+    gap: 8px;
+    height: auto !important;
+    margin: 0 !important;
+    overflow-x: auto;
+  }
+
+  /* --- 4. Product Details, Swatches & Specs --- */
+  #title {
+    font-size: 16px !important;
+    line-height: 22px !important;
+  }
+
+  .dimension-values-list {
+    gap: 8px !important;
+    margin-bottom: 10px !important;
+  }
+
+  .inline-twister-swatch {
+    height: auto !important;
+    margin: 0 !important;
+  }
+
+  .size_names-button,
+  #configuration_0,
+  #configuration_1 {
+    width: auto !important;
+    max-width: none !important;
+    height: auto !important;
+    padding: 6px 10px !important;
+  }
+
+  .swatch-title-text-display {
+    width: auto !important;
+    height: auto !important;
+    padding: 0 !important;
+    font-size: 13px !important;
+  }
+
+  #config-1 {
+    padding-top: 0 !important;
+  }
+
+  /* Buy Box full-width mobile buttons */
+  .a-section-button,
+  .a-button-input,
+  #exportAlternativeTriggerButton-announce,
+  #wishListMainButton,
+  .a-button-text {
+    width: 100% !important;
+    display: block !important;
+    text-align: center !important;
+  }
+
+  .a-section-button {
+    height: 40px !important;
+    line-height: 38px !important;
+    margin-top: 10px;
+  }
+
+  #exportAlternativeTriggerButton-announce {
+    padding: 9px 11px !important;
+  }
+
+  /* Specs table mobile spacing */
+  .a-span3 {
+    width: 45% !important;
+    height: auto !important;
+  }
+
+  .a-span9 {
+    width: 55% !important;
+    height: auto !important;
+  }
+
+  .a-spacing-mini,
+  .a-spacing-mini.more-space {
+    min-height: auto !important;
+    margin-bottom: 10px !important;
+  }
+
+  /* Top Brand cards stack vertically */
+  .a-column {
+    width: 100% !important;
+  }
+
+  /* --- 5. Footer --- */
+  .navFooterCardLinks {
+    flex-direction: column !important;
+    gap: 10px !important;
+  }
+}

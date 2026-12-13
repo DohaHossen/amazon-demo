@@ -1,0 +1,137 @@
+/* ==============================
+  above main part(apple watch family)
+============================== */
+#dp {
+  background-color: rgb(255, 255, 255);
+  height: auto;
+  max-width: 1500px;
+  min-width: 1000px;
+  margin: 0px;
+}
+#above-dp-container {
+  display: block;
+  height: 20px;
+  width: 1359px;
+  margin: -20px -18px 0px -18px;
+  padding-bottom: 20px;
+}
+#dp-container {
+  display: block;
+  height: auto;
+  min-width: 996px;
+  margin: 20px 0px 0px 0px;
+  padding: 0px 18px 18px 18px;
+}
+#appleFamilyStripe_feature {
+  display: block;
+  height: 159px;
+  width: 1323px;
+}
+.apple-brand-showcase_family {
+  background-color: #fafafa;
+  box-shadow: rgba(0, 0, 0, 0.05) 0px 14px 20px -14px inset;
+  display: flex;
+  justify-content: center;
+  height: 139px;
+}
+.qa-title {
+  border: none;
+  display: inline;
+  height: 117px;
+  width: 173px;
+  max-width: 100%;
+}
+.qa-showcase {
+  display: flex;
+  flex-shrink: 1;
+  height: 139px;
+  width: 1149px;
+  justify-content: space-evenly;
+  margin-bottom: 0px;
+  min-width: 0px;
+}
+.qa-showcase-item {
+  display: block;
+  flex: 1 1 0%;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  height: 139px;
+  line-height: 20px;
+  margin-left: 3px;
+  margin-right: 3px;
+  min-width: 85px;
+  width: 158px;
+  position: relative;
+  text-align: center;
+}
+.apple-item {
+  display: block;
+  height: 101px;
+  width: 158px;
+  margin-bottom: 0px;
+  margin-top: 8px;
+  overflow: hidden;
+  text-align: center;
+}
+.qa-link {
+  text-decoration-color: rgb(0, 102, 192);
+  text-decoration-line: none;
+  text-decoration-style: solid;
+  text-decoration-thickness: auto;
+}
+.qa-image {
+  border: none;
+  color: rgb(0, 102, 192);
+  cursor: pointer;
+  display: block;
+  height: 85px;
+  width: 85px;
+  margin-bottom: 0px;
+  margin-left: 36.5px;
+  margin-right: 36.5px;
+  margin-top: 0px;
+  max-width: 100%;
+  text-align: center;
+}
+.qa-item-title {
+  color: rgb(0, 102, 192);
+  cursor: pointer;
+  display: inline;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  line-height: 16px !important;
+  text-align: center;
+}
+
+.qa-showcase-item:hover .qa-item-title {
+  color: rgb(199, 81, 31);
+}
+
+.qa-tooltip {
+  position: absolute;
+  top: 125px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 10px 16px;
+  background-color: #ffffff;
+  color: #0f1111;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  border: 1px solid #d5d9d9;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  white-space: nowrap;
+  z-index: 100;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.15s ease;
+}
+
+.qa-showcase-item:hover .qa-tooltip {
+  opacity: 1;
+  visibility: visible;
+}
+
+.qa-showcase-item:hover .qa-image {
+  filter: brightness(1.09);
+}
